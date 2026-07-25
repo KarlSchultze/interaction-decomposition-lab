@@ -30,3 +30,25 @@ Stable manuscript material
 
 This graph describes workflow dependencies, not mathematical claims.
 
+The current mathematical definition graph is maintained in `definitions.md`.
+
+## Current Evidence Flow
+
+```text
+D-001–D-007 finite baseline
+        |
+        v
+C-001 candidate intake
+        |
+        v
+O-001–O-003 direct proof + E-001 counterexample search
+        |
+        v
+C-001 artifact-level audit: Pass
+        |
+        v
+Sprint-010 promotion review: Deferred
+        |
+        v
+Independent review and model-scope decision
+```

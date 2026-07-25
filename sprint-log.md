@@ -1,8 +1,120 @@
 # Sprint Log
 
+## Completed Sequence: Sprint-011 through Sprint-020
+
+- Sprint-011: external AI review; model classified Illustrative.
+- Sprint-012: baseline stabilized within Illustrative scope.
+- Sprint-013: construction rules compared.
+- Sprint-014: C-002 admitted.
+- Sprint-015: C-002 proof and E-002 completed.
+- Sprint-016: C-002 audited; promotion deferred.
+- Sprint-017: uniqueness and identifiability framework established.
+- Sprint-018: C-003 proof and E-003 completed.
+- Sprint-019: C-004 proof and E-004 completed.
+- Sprint-020: C-003 and C-004 audited; integrated promotion deferred.
+
+## Canonical Repository Backfill: Sprint-001 through Sprint-010
+
+- Wrote a complete repository-wide canonical package for every completed sprint.
+- Updated README, ROADMAP, CHANGELOG, all manuscript subfolders, exercises, proofs, references, releases, and solutions.
+- Added the current Sprint-010 working manuscript.
+- Preserved status distinctions between working draft, candidate, proof complete, audited, and promotion deferred.
+- Inspected the current manuscript and checkpoint history.
+
+## Planned Sequence: Sprint-011 through Sprint-020
+
+- Sprint-011: independent review and model-scope decision.
+- Sprint-012: baseline revision and stabilization.
+- Sprint-013: construction-rule design.
+- Sprint-014: construction and existence candidate intake.
+- Sprint-015: existence proof and counterexample cycle.
+- Sprint-016: existence audit and promotion gate.
+- Sprint-017: uniqueness and identifiability framework.
+- Sprint-018: uniqueness candidate and non-uniqueness search.
+- Sprint-019: analytic structure and approximation intake.
+- Sprint-020: integrated audit, promotion review, and roadmap.
+
+## Planned Sequence
+
+- Sprint-002: theorem-ledger protocol.
+- Sprint-003: proof-audit standard.
+- Sprint-004: source and citation standard.
+- Sprint-005: candidate chapter boundaries.
+- Sprint-006: definitions and assumptions baseline.
+- Sprint-007: candidate-statement intake.
+- Sprint-008: bounded proof and experiment cycle.
+- Sprint-009: dependency and proof audit.
+- Sprint-010: promotion readiness and roadmap review.
+
+## Sprint-006
+
+- **Status:** Complete
+- Defined a finite vector-space baseline with subset-indexed components.
+- Separated exact reconstruction, truncation, and remainder.
+- Recorded explicit exclusions for existence, uniqueness, construction, convergence, error bounds, and applications.
+
+## Sprint-007
+
+- **Status:** Complete
+- Established the candidate intake template and triage rules.
+- Admitted C-001 as a bounded finite-algebra candidate with obligations O-001–O-003.
+- Made no existence, uniqueness, construction, or error-bound claim.
+
+## Sprint-008
+
+- **Status:** Complete
+- Discharged C-001 obligations O-001–O-003 with a direct finite-sum proof.
+- Ran E-001 successfully across 834 deterministic rational cases.
+- Kept computational evidence separate from deductive proof.
+
+## Sprint-009
+
+- **Status:** Complete
+- Audited C-001 against the full checklist.
+- Found no blocking, major, or minor issue.
+- Recorded the limitation that no external peer review has occurred.
+
+## Sprint-010
+
+- **Status:** Complete
+- Reviewed definitions, C-001, proof, experiment, audit, sources, and exposition readiness.
+- Deferred canonical promotion pending stable definitions, model-scope confirmation, independent review, and exposition context.
+- Recommended Sprint-011 for independent review and a model-scope decision.
+
+## Sprint-005
+
+- **Status:** Complete
+- Produced a provisional, dependency-ordered chapter map.
+- Separated definitions, existence, uniqueness, approximation, experiments, and audited results.
+
+## Sprint-004
+
+- **Status:** Complete
+- Established bibliographic, source-preference, verification, and literature-search requirements.
+- Recorded that no external mathematical source is currently relied upon.
+
+## Sprint-003
+
+- **Status:** Complete
+- Established the proof-audit checklist, finding severities, outcomes, and re-audit rules.
+
+## Sprint-002
+
+- **Status:** Complete
+- Established ledger fields, identifiers, transitions, review requirements, and a schema fixture.
+- Confirmed that the mathematical ledger remained empty.
+
+## Sprint-001
+
+- **Status:** Complete
+- **Goal:** Establish the glossary and notation register.
+- Created the Sprint-001 record and initialized the register.
+- Registered workflow terminology and identifier conventions.
+- Reviewed the repository and deferred mathematical notation to Sprint-006.
+- No mathematical theorem has been proposed or asserted.
+
 ## Sprint-000
 
 - Established repository architecture.
 - Documented workflow, lifecycle, Definition of Done, and naming policy.
 - Created theorem-neutral ledgers and placeholders.
-

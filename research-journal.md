@@ -2,7 +2,98 @@
 
 ## Entries
 
+### Sprint-011
+
+Google Gemini reviewed the finite baseline and C-001 as an external AI reviewer. It found no blocking or major issue, confirmed the identity, recommended formal set-difference notation, and advised treating C-001 as an elementary supporting identity. The finite model is classified Illustrative. This was independent AI review, not human peer review.
+
+### Sprint-012
+
+The external-review findings were resolved. Formal set-difference notation is now used, C-001 is framed as an illustrative supporting identity, and D-001–D-007 are stable within the Illustrative finite model. The focused re-audit found no changed obligation.
+
+### Sprint-013
+
+Three construction rules were compared. Weighted allocation was selected for a bounded existence candidate, direct-sum coordinates were reserved for uniqueness work, and baseline allocation was retained as a non-uniqueness witness. Each rule depends on explicit extra data.
+
+### Sprint-014
+
+C-002 was admitted: normalized weights construct an exact component family by scalar allocation. The candidate is explicitly conditional on supplied weights and makes no uniqueness or canonicality claim.
+
+### Sprint-015
+
+O-004–O-006 were discharged by finite distributivity and weight normalization. E-002 was prepared as a rational counterexample search. C-002 is Proof complete and makes no uniqueness or canonicality claim.
+
+### Sprint-016
+
+C-002 passed audit with no blocking, major, or minor finding. Promotion is deferred because normalized weights are arbitrary extra data; the result is correct but illustrative.
+
+### Sprint-017
+
+Equality, direct-sum admissibility, and relative identifiability were defined. An explicit component-transfer construction shows D-004 alone is non-unique whenever two indices and a nonzero vector are available.
+
+### Sprint-018
+
+C-003 was admitted and proved directly from the indexed direct-sum definition. The conclusion is existence and uniqueness relative to supplied subspaces, while the earlier transfer witness shows why D-004 alone is insufficient.
+
+### Sprint-019
+
+A normed extension D-014–D-015 was introduced only for approximation questions. C-004 follows from C-001 and the finite triangle inequality; it is a finite bound with no convergence rate or sharpness claim.
+
+### Sprint-020
+
+External AI review confirmed C-003 and C-004 with no blocking or major finding. C-003 is classified Temporary because it restates supplied direct-sum structure; C-004 is Illustrative because it is a standard finite triangle-inequality bound. Both passed integrated audit. The next priority is a non-arbitrary construction principle.
+
+### Canonical Repository Backfill for Sprint-001 through Sprint-010
+
+The completed sprint sequence was redone across the entire canonical repository. Each sprint now updates README, ROADMAP, CHANGELOG, every manuscript subfolder, exercises, proofs, references, releases, and solutions, with explicit no-content or no-release records where appropriate. Sprint-010 has a complete current working manuscript. The records show historical status rather than retroactively presenting material as established. Stable promotion remains deferred, while the working manuscript visibly contains the status-labeled finite baseline and C-001.
+
+### Sprint-011 through Sprint-020 Planning
+
+Sprints 011 through 020 were planned as the next dependency-ordered research arc. Independent human review and a model-scope decision precede baseline stabilization. Construction and existence work is separated into design, intake, evidence, and audit. Uniqueness work begins only after the construction track is dispositioned, and approximation work begins only after explicit analytic structure is introduced. Sprint-020 is an integrated audit and promotion gate; the plan does not require a positive result or canonical promotion.
+
+### Sprint-006
+
+The first mathematical baseline uses a finite label set and a vector space so that all component sums are finite. Exact decomposition is defined only as a reconstruction condition. Truncation and remainder are separately defined, and no existence, uniqueness, canonical construction, approximation, or application claim is made.
+
+### Sprint-007
+
+C-001 was admitted as the first candidate statement. It concerns only the remainder identity obtained by splitting an assumed exact finite sum into retained and omitted indices. The candidate is intentionally modest so the repository can exercise its full evidence and audit workflow before attempting broader questions.
+
+### Sprint-008
+
+The direct proof of C-001 discharged O-001–O-003 by finite-set partition, finite-sum splitting, and vector-space subtraction. E-001 found no counterexample across 834 deterministic rational cases, including empty-label and empty/full-retention boundaries. The experiment is recorded as supporting evidence, not proof.
+
+### Sprint-009
+
+C-001 passed the repository's artifact-level proof audit with no blocking, major, or minor findings. The audit verified statement scope, dependency closure, proof obligations, boundary cases, experiment reproducibility, and record integrity. It also records that no external peer review has occurred.
+
+### Sprint-010
+
+Promotion of D-001–D-007 and C-001 was reviewed and deferred. The proof audit passed, but manuscript readiness did not: definitions remain Working, the role of the abstract finite model is unresolved, independent human review has not occurred, and canonical exposition is not stable. No change to the canonical repository is authorized. Sprint-011 is recommended for review and a model-scope decision.
+
+### Sprint-005
+
+The candidate chapter map was organized by dependency rather than by presumed importance. Existence, uniqueness, approximation, experiments, and audited results remain separate. Every unit is marked provisional, missing, or empty.
+
+### Sprint-004
+
+The source standard now requires primary-source preference, exact locators, applicable-hypothesis checks, and explicit search limitations. No literature claim or external mathematical dependency was introduced.
+
+### Sprint-003
+
+The proof-audit standard now distinguishes blocking, major, minor, and note findings and defines pass, remediation, unresolved, and withdrawal outcomes. Experimental evidence is explicitly excluded from serving as deductive proof.
+
+### Sprint-002
+
+The theorem-ledger protocol now requires explicit statements, assumptions, definitions, dependencies, obligations, evidence, history, and promotion status. Proof-complete and audited statuses are intentionally distinct. No mathematical entry was added.
+
+### Sprint-002 through Sprint-010 Planning
+
+Sprints 002 through 010 were initialized as a dependency-ordered plan. They remain planned, not active or complete. The sequence establishes governance and evidence standards before admitting candidate mathematical statements, then separates proof work, audit, and promotion decisions. Sprint-001 remains the sole active sprint.
+
+### Sprint-001
+
+Sprint-001 established the project glossary, workflow identifier conventions, entry requirements, and change process. A repository inventory found no established mathematical notation. The meaning of interaction decomposition remains provisional pending Sprint-006, where objects, domains, and assumptions will be made explicit. No material is ready for promotion to the canonical repository.
+
 ### Sprint-000
 
 The project architecture was initialized. No new mathematical theorem was proposed or asserted.
-
