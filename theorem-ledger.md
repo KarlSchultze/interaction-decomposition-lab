@@ -126,4 +126,106 @@ The following is a non-mathematical schema fixture, not a ledger entry:
 
 ## Naming Policy
 
+### C-005: Boolean-lattice reconstruction
+
+- **Status:** Audited
+- **Statement:** Every finite set function is reconstructed on every subset by the subset sum of its Boolean-lattice Möbius coefficients.
+- **Definitions:** D-016–D-018.
+- **Assumptions:** finite `N`; vector-valued set function.
+- **Dependencies:** finite binomial cancellation; classical Möbius inversion.
+- **Proof obligations:** O-010–O-012.
+- **Evidence:** `proofs/C-005.md`; `experiments/check_mobius.py`; `audits/C-005-C-009.md`.
+- **History:** Sprints 024–027 — admitted, proved, tested, and audited.
+- **Promotion:** Ready for bounded supporting use after Sprint-050; no novelty claim.
+
+### C-006: Transform-relative uniqueness
+
+- **Status:** Audited
+- **Statement:** The Möbius coefficients are the unique family satisfying subset-sum reconstruction.
+- **Definitions:** D-016–D-018.
+- **Assumptions:** those of C-005.
+- **Dependencies:** C-005 and finite induction.
+- **Proof obligations:** base case, induction step, scope limitation.
+- **Evidence:** `proofs/C-006.md`; `audits/C-005-C-009.md`.
+- **History:** Sprints 028–030 — admitted, proved, tested, and audited.
+- **Promotion:** Ready for bounded supporting use after Sprint-050.
+
+### C-007: Relabeling equivariance
+
+- **Status:** Audited
+- **Statement:** Möbius coefficients commute with bijective relabeling of the ground set.
+- **Definitions:** D-016, D-017, D-020.
+- **Assumptions:** a bijection of finite ground sets.
+- **Dependencies:** finite-sum reindexing.
+- **Proof obligations:** subset bijection, cardinality preservation, transported values.
+- **Evidence:** `proofs/C-007.md`; `experiments/check_mobius.py`; `audits/C-005-C-009.md`.
+- **History:** Sprints 041–044 — admitted, proved, tested, and audited.
+- **Promotion:** Ready for bounded supporting use after Sprint-050.
+
+### C-008: Finite-difference representation
+
+- **Status:** Audited
+- **Statement:** Each Möbius coefficient equals the corresponding iterated finite difference at the empty set.
+- **Definitions:** D-016–D-018.
+- **Assumptions:** finite `N`; additive codomain.
+- **Dependencies:** expansion of commuting finite-difference operators.
+- **Proof obligations:** operator definition, expansion, sign convention.
+- **Evidence:** `proofs/C-008.md`; `audits/C-005-C-009.md`.
+- **History:** Sprint-045 — translated and audited.
+- **Promotion:** Ready for bounded supporting use after Sprint-050.
+
+### C-009: Order-truncation tail bound
+
+- **Status:** Audited
+- **Statement:** At `N`, the order-`k` remainder is the sum of coefficients above order `k`, with the corresponding finite norm bound.
+- **Definitions:** D-016–D-019.
+- **Assumptions:** C-005; normed codomain for the inequality.
+- **Dependencies:** C-005 and the finite triangle inequality.
+- **Proof obligations:** partition by order and apply the norm inequality.
+- **Evidence:** `proofs/C-009.md`; `audits/C-005-C-009.md`.
+- **History:** Sprints 031–040 — formulated, proved, tested, reviewed, and audited.
+- **Promotion:** Ready for bounded supporting use after Sprint-050.
+
+### C-010: Finite Möbius stability
+
+- **Status:** Audited
+- **Statement:** Uniform input error `delta` changes coefficient `A` by at most `2^|A| delta`.
+- **Evidence:** `proofs/C-010.md`; `experiments/check_stability.py`.
+- **Promotion:** Bounded supporting result.
+
+### C-011: Averaging-operator algebra
+
+- **Status:** Audited
+- **Statement:** Product-space averages satisfy `E_AE_B=E_(A intersection B)` and are orthogonal projections.
+- **Evidence:** `proofs/C-011-C-015.md`; `experiments/check_product_decomposition.py`.
+- **Promotion:** Ready for bounded exposition.
+
+### C-012: Canonical product-space decomposition
+
+- **Status:** Audited
+- **Statement:** Operator Möbius inversion gives the unique orthogonal component family.
+- **Evidence:** `proofs/C-011-C-015.md`; `experiments/check_product_decomposition.py`.
+- **Promotion:** Ready for bounded exposition.
+
+### C-013: Projection and energy calculus
+
+- **Status:** Audited
+- **Statement:** Components satisfy reconstruction, Parseval, and exact order-tail energy identities.
+- **Evidence:** `proofs/C-011-C-015.md`.
+- **Promotion:** Ready for bounded exposition.
+
+### C-014: Relabeling naturality
+
+- **Status:** Audited
+- **Statement:** Measure-preserving coordinate relabeling intertwines component projections.
+- **Evidence:** `proofs/C-011-C-015.md`.
+- **Promotion:** Ready for bounded exposition.
+
+### C-015: Operator/Möbius compatibility
+
+- **Status:** Audited
+- **Statement:** `Pi_Af` is the Möbius coefficient of `A -> E_Af`.
+- **Evidence:** `proofs/C-011-C-015.md`.
+- **Promotion:** Ready for bounded exposition.
+
 “The LRAK Theorem” is reserved for the final grand theorem and must not be used elsewhere.

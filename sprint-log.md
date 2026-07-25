@@ -53,6 +53,34 @@
 - Separated exact reconstruction, truncation, and remainder.
 - Recorded explicit exclusions for existence, uniqueness, construction, convergence, error bounds, and applications.
 
+## Sprints 021–050
+
+- Selected and scoped the finite set-function domain.
+- Added D-016–D-020 and audited C-005–C-009.
+- Added proofs for reconstruction, uniqueness, equivariance, finite
+  differences, and the order-tail bound.
+- Added a reproducible rational test suite with 12,090 checked cases.
+- Completed all thirty laboratory sprint records and all thirty repository-wide
+  canonical checkpoint packages.
+- Applied the Sprint-050 promotion gate: bounded supporting exposition approved;
+  project-level synthesis and release remain deferred.
+
+## Sprint-051
+
+- Added D-021–D-023 and `application-contract.md`.
+- Selected feature-coalition evaluation as a Working application contract.
+- Required explicit masking/reference provenance.
+- Admitted no theorem and promoted no application semantics.
+- Closed the complete canonical Sprint-051 package.
+
+## Sprints 052–100
+
+- Audited C-010 through C-015 across five proof gates.
+- Added stability and product-decomposition test suites.
+- Recorded the dependent-measure countermodel and minimal operator axioms.
+- Completed all laboratory and canonical sprint packages through Sprint-100.
+- Deferred reserved final naming pending a genuinely new consequence and expert review.
+
 ## Sprint-007
 
 - **Status:** Complete

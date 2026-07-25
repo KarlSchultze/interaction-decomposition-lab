@@ -54,6 +54,38 @@ Sprints 011 through 020 were planned as the next dependency-ordered research arc
 
 The first mathematical baseline uses a finite label set and a vector space so that all component sums are finite. Exact decomposition is defined only as a reconstruction condition. Truncation and remainder are separately defined, and no existence, uniqueness, canonical construction, approximation, or application claim is made.
 
+## Sprints 021–050 — Finite Set-Function Arc
+
+The project selected finite set functions as a bounded domain and classical
+Boolean-lattice Möbius inversion as an explicit construction rule. D-016
+through D-020 and C-005 through C-009 were developed incrementally through
+candidate intake, proof, computation, audit, and promotion gates.
+
+The integrated evidence supports reconstruction, transform-relative
+uniqueness, relabeling equivariance, a finite-difference representation, and a
+finite order-tail bound. These are classical supporting results, not novelty
+claims. The Sprint-050 gate permits bounded canonical exposition while
+retaining research-draft status and explicit application limitations.
+
+## Sprint-051 — Application Contract
+
+Feature-coalition evaluation was selected as the first bounded application
+contract. The evaluation protocol is part of the mathematical data because
+different masking, reference, or intervention rules generally produce
+different set functions. Möbius coefficients are therefore interpreted as
+protocol-relative algebraic increments. No causal or protocol-independent
+interpretation was admitted.
+
+## Sprints 052–100 — Operator Synthesis
+
+The project established a sharp finite Möbius stability estimate, constructed
+the finite product-space averaging algebra, derived its unique orthogonal
+component projections, proved reconstruction and energy identities, and
+identified those components with Hilbert-valued Möbius coefficients. A
+dependent-measure countermodel fixed the independence boundary. The resulting
+synthesis is rigorous but substantially classical, so reserved final naming
+was deferred at Sprint-100.
+
 ### Sprint-007
 
 C-001 was admitted as the first candidate statement. It concerns only the remainder identity obtained by splitting an assumed exact finite sum into retained and omitted indices. The candidate is intentionally modest so the repository can exercise its full evidence and audit workflow before attempting broader questions.

@@ -2,6 +2,43 @@
 
 This baseline defines a deliberately abstract finite model. It does not assert that a decomposition exists uniquely, arises canonically, or models any particular application.
 
+## Finite Set-Function Extension (Sprint-022)
+
+- **D-016 — Finite set function:** a map `f : P(N) -> V`.
+- **D-017 — Boolean-lattice Möbius coefficient:**
+  `m_f(A) = sum_(B contained in A) (-1)^(|A|-|B|) f(B)`.
+- **D-018 — Subset-sum reconstruction:** the identity
+  `f(S) = sum_(A contained in S) m_f(A)`.
+- **D-019 — Möbius interaction order:** the cardinality `|A|` attached to
+  coefficient `m_f(A)`.
+- **D-020 — Relabeling transport:** for a bijection `sigma : N -> N'`,
+  `(sigma_*f)(T) = f(sigma^{-1}(T))`.
+
+These definitions are stable within the finite set-function model after the
+Sprint-050 integrated audit. They do not impose application semantics.
+
+## Application Extension (Sprint-051)
+
+- **D-021 — Coalition-evaluation protocol:** complete instructions assigning an
+  output to every retained feature coalition, including handling of absent
+  features.
+- **D-022 — Protocol-relative set function:** `v_P,x(S)`, the output produced
+  by protocol `P` for coalition `S` at target `x`.
+- **D-023 — Protocol-relative algebraic interaction:** the Möbius coefficient
+  of `v_P,x`, interpreted only relative to `P`.
+
+These entries have Working status. They do not define causal effects.
+
+## Stability and Product-Space Extension
+
+- **D-024:** uniform set-function perturbation norm.
+- **D-025:** finite product probability space.
+- **D-026:** its finite `L^2` Hilbert space.
+- **D-027:** coordinate-retention averaging projection `E_A`.
+- **D-028:** pure projection `Pi_A` by operator Möbius inversion.
+- **D-029:** order truncation `T_k`.
+- **D-030:** observable-information set function `A -> E_Af`.
+
 ## Standing Assumptions
 
 - `F` is a field.

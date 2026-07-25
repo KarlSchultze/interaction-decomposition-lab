@@ -33,6 +33,24 @@
 
 ## Sprint-021 Recommendation
 
-- [ ] Select a concrete application domain or invariant construction principle.
-- [ ] Formulate a non-tautological component-construction candidate.
-- [ ] Test whether the proposed rule reduces arbitrary choices.
+- [ ] Adopt finite set functions as the bounded application domain for the next research arc.
+- [ ] Investigate Möbius inversion on the Boolean lattice as the non-arbitrary construction principle.
+- [ ] Complete the domain-scope and notation work before admitting a mathematical candidate.
+- [ ] Execute the incremental Sprint-021–050 plan in `SPRINTS-021-050-PLAN.md`.
+
+## Planned Research Arcs
+
+- [x] Sprints 021–030: canonical construction, reconstruction, and transform-relative uniqueness.
+- [x] Sprints 031–040: interaction order, truncation, finite approximation, and external AI critique.
+- [x] Sprints 041–050: relabeling invariance, finite-difference interpretation, application stress tests, and a major promotion gate.
+
+## Sprints 051–100
+
+- [x] Sprints 051–060: validated application semantics and finite perturbation stability.
+- [x] Sprints 061–070: established the averaging-operator algebra on finite product spaces.
+- [x] Sprints 071–080: proved and audited the canonical product-space decomposition.
+- [x] Sprints 081–090: proved compatibility with Boolean-lattice Möbius components and delimited dependent measures.
+- [x] Sprints 091–100: completed synthesis readiness; reserved final naming deferred.
+
+Detailed objectives and closure evidence are recorded in
+`SPRINTS-051-100-PLAN.md`.

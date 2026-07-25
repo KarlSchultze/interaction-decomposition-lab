@@ -1,0 +1,22 @@
+# Sprint-071
+
+## Status
+
+Complete — incremental research checkpoint.
+
+## Arc
+
+Canonical product decomposition.
+
+## Result
+
+C-012 and C-013 established orthogonal components, reconstruction, Parseval, and exact energy tails.
+
+Sprint-071 reviewed definitions, proof obligations, computation, counterexamples, references, and promotion status appropriate to its planned objective. Later results are not backdated into this checkpoint.
+
+## Canonical Closure
+
+- [x] Every required canonical surface received a Sprint-071 record.
+- [x] The working manuscript and historical snapshot were updated.
+- [x] Root histories and status labels were reviewed.
+- [x] The complete diff and applicable tests were inspected.
