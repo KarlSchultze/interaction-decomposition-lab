@@ -39,7 +39,31 @@ These entries have Working status. They do not define causal effects.
 - **D-029:** order truncation `T_k`.
 - **D-030:** observable-information set function `A -> E_Af`.
 
+## Semilattice Extension
+
+- **D-031 — Finite meet-semilattice with top:** a finite poset `L` with every
+  binary meet and a greatest element `1`.
+- **D-032 — Semilattice projection system:** self-adjoint operators satisfying
+  `E_1=I` and `E_xE_y=E_(x meet y)`.
+- **D-033 — Semilattice Möbius function:** the convolution inverse of the zeta
+  function in the incidence algebra of `L`.
+- **D-034 — Pure semilattice projection:**
+  `Q_x=sum_(y<=x)mu_L(y,x)E_y`.
+
 ## Standing Assumptions
+
+## Approximate, Dependent, and Categorical Extensions
+
+- **D-035 — Operator defect triple:** the maximum idempotence,
+  self-adjointness, and meet-composition errors.
+- **D-036 — Reference-close system:** an operator family uniformly within
+  `epsilon` of a specified exact semilattice representation.
+- **D-037 — Meet-admissible information family:** conditional expectations
+  satisfying the exact meet-composition law.
+- **D-038 — Exact-system intertwiner:** a bounded map commuting with every
+  indexed projection.
+- **D-039 — Orthogonal L-grading:** an orthogonal direct-sum decomposition
+  indexed by the semilattice.
 
 - `F` is a field.
 - `V` is a vector space over `F`.

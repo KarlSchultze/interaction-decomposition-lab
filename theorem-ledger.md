@@ -214,6 +214,23 @@ The following is a non-mathematical schema fixture, not a ledger entry:
 - **Evidence:** `proofs/C-011-C-015.md`.
 - **Promotion:** Ready for bounded exposition.
 
+### C-016: Semilattice projection decomposition
+
+- **Status:** Audited
+- **Statement:** A finite meet-semilattice representation by self-adjoint
+  projections has unique pairwise orthogonal Möbius components `Q_x` that sum
+  to the identity and reconstruct every filtration projection.
+- **Definitions:** D-031–D-034.
+- **Assumptions:** finite meet-semilattice with top; Hilbert space;
+  `E_1=I`, `E_xE_y=E_(x meet y)`, and `E_x*=E_x`.
+- **Dependencies:** finite-poset Möbius inversion and semilattice-algebra
+  multiplication.
+- **Evidence:** `proofs/C-016.md`; `semilattice-projection-system.md`;
+  `semilattice-source-audit.md`.
+- **History:** Sprints 111–120 — defined, proved, delimited, compared, and
+  audited.
+- **Promotion:** Bounded classical exposition only; no novelty claim.
+
 ### C-014: Relabeling naturality
 
 - **Status:** Audited
@@ -227,5 +244,44 @@ The following is a non-mathematical schema fixture, not a ledger entry:
 - **Statement:** `Pi_Af` is the Möbius coefficient of `A -> E_Af`.
 - **Evidence:** `proofs/C-011-C-015.md`.
 - **Promotion:** Ready for bounded exposition.
+
+### C-017: Reference-model perturbation bound
+
+- **Status:** Audited
+- **Statement:** If an operator family is uniformly `epsilon`-close to an exact
+  semilattice projection system, its Möbius components are within
+  `M_x epsilon` of the exact components, with explicit component-defect bounds.
+- **Definitions:** D-033–D-036.
+- **Assumptions:** finite meet-semilattice; operator norm; specified exact
+  reference system.
+- **Evidence:** `proofs/C-017.md`; `approximate-operator-system.md`.
+- **History:** Sprints 121–130.
+- **Promotion:** Bounded classical perturbation estimate; no novelty claim.
+
+### C-018: Meet-admissible dependent decomposition
+
+- **Status:** Audited
+- **Statement:** A finite semilattice of conditional-expectation projections
+  satisfying the meet-composition law has the C-016 orthogonal decomposition,
+  even when named observables are dependent.
+- **Definitions:** D-031, D-033, D-034, D-037.
+- **Assumptions:** finite probability space and meet-admissible information
+  family.
+- **Evidence:** `proofs/C-018.md`; `dependent-commuting-square-system.md`.
+- **History:** Sprints 131–140.
+- **Promotion:** Bounded classical extension; no causal or novelty claim.
+
+### C-019: Functorial splitting
+
+- **Status:** Audited
+- **Statement:** Exact self-adjoint semilattice representations and orthogonal
+  semilattice-graded Hilbert spaces are mutually recovered by zeta and Möbius
+  transforms; intertwiners preserve components and tensor products split
+  componentwise.
+- **Definitions:** D-031–D-034, D-038, D-039.
+- **Assumptions:** fixed finite meet-semilattice with top.
+- **Evidence:** `proofs/C-019.md`; `universal-splitting.md`.
+- **History:** Sprints 141–150.
+- **Promotion:** Bounded categorical exposition; novelty deferred.
 
 “The LRAK Theorem” is reserved for the final grand theorem and must not be used elsewhere.

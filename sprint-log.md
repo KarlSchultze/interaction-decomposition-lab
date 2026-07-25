@@ -1,5 +1,45 @@
 # Sprint Log
 
+## Sprints 121–150
+
+- Sprints 121–130 developed and audited C-017 with explicit incidence-row
+  perturbation constants and a clear near-exactness obstruction.
+- Sprints 131–140 developed and audited C-018 for meet-admissible dependent
+  conditional expectations.
+- Sprints 141–150 developed and audited C-019, including functoriality, tensor
+  products, and restriction boundaries.
+- All three gates retained bounded classical exposition and rejected novelty.
+
+## Sprints 103–120
+
+- Sprints 103–110 completed the classical-corollary audit, candidate-gap
+  search, adversarial review, and documented novelty reset.
+- Sprints 111–113 defined D-031–D-034 and admitted C-016.
+- Sprints 114–117 proved reconstruction, idempotence, orthogonality,
+  completeness, and filtration-relative uniqueness.
+- Sprint-118 compared Boolean, chain, partition, and non-distributive cases.
+- Sprint-119 confirmed classical overlap with incidence and semilattice
+  algebras.
+- Sprint-120 audited C-016 for bounded classical exposition and rejected it as
+  a novelty target.
+
+## Sprint-102
+
+- Completed the exact notation, hypothesis, formula, and uniqueness dictionary.
+- Classified all C-010–C-015 content as classical equivalence or elementary
+  classical consequence.
+- Recorded the almost-sure, independence, centering, variance, and
+  measure-dependence boundaries.
+- Retained no current claim as a standalone novelty target.
+
+## Sprint-101
+
+- Completed the primary-source and classical-boundary map for C-005 through C-015.
+- Recorded direct-overlap, classical-consequence, and unresolved translation
+  classifications.
+- Assigned the exact hypothesis-and-notation comparison to Sprint-102.
+- Updated every canonical surface and preserved research-draft status.
+
 ## Completed Sequence: Sprint-011 through Sprint-020
 
 - Sprint-011: external AI review; model classified Illustrative.

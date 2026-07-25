@@ -2,6 +2,63 @@
 
 ## Entries
 
+### Sprints 121–130
+
+C-017 bounds approximate Möbius components relative to a supplied exact
+semilattice system. Reconstruction itself remains exact for arbitrary operator
+data; only projection structure degrades. The audit refused to infer a nearby
+exact system from small internal defects.
+
+### Sprints 131–140
+
+C-018 shows that dependent observables admit the orthogonal construction when
+their conditional expectations form an exact commuting-square semilattice.
+A shared-latent example demonstrates genuine dependence with admissibility.
+No causal or variable-intrinsic semantics were inferred.
+
+### Sprints 141–150
+
+C-019 identifies exact projection systems with orthogonal semilattice gradings
+through mutually inverse zeta and Möbius transforms. Intertwiners preserve
+grades and tensor products factor. Arbitrary restrictions can merge grades.
+The gate admitted categorical exposition but deferred novelty.
+
+### Sprints 103–110
+
+The provenance audit reduced every current operator claim to a direct
+classical result, corollary, or restatement. Three possible gaps were tested.
+Finite semilattice projections were selected for rigorous development but
+failed the novelty test against semilattice-algebra idempotents. Approximate
+operators and dependent measures remain directions, not claims. Sprint-110
+therefore closed with a documented reset.
+
+### Sprints 111–120
+
+D-031–D-034 and C-016 extend the Boolean construction to a finite
+meet-semilattice with top. Incidence-algebra Möbius inversion yields unique
+pairwise annihilating idempotents; self-adjointness makes them orthogonal
+projections. Boolean, chain, partition, and non-distributive examples confirm
+that distributivity is unnecessary. The source audit places the construction
+in classical semilattice-algebra theory, so C-016 is admitted only as bounded
+classical exposition.
+
+### Sprint-102
+
+The exact dictionary confirms that `E_Af=E[f|X_A]` and that `Pi_Af` is the
+standard Hoeffding/functional-ANOVA effect under product independence.
+C-011–C-013 and C-015 are exact classical equivalences; C-010 and C-014 are
+elementary consequences. The audit also separates total squared `L^2` energy
+from variance, which excludes the empty-set constant component.
+
+### Sprint-101
+
+A primary-source ledger now maps C-005 through C-015 to Rota's incidence
+algebra, Hoeffding/functional ANOVA, conditional-expectation projection, and
+variance-decomposition traditions. The working classification is deliberately
+conservative: the current package is classical overlap or close classical
+consequence until an exact translation audit says otherwise. No theorem,
+promotion, or novelty claim was added.
+
 ### Sprint-011
 
 Google Gemini reviewed the finite baseline and C-001 as an external AI reviewer. It found no blocking or major issue, confirmed the identity, recommended formal set-difference notation, and advised treating C-001 as an elementary supporting identity. The finite model is classified Illustrative. This was independent AI review, not human peer review.

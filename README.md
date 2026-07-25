@@ -13,6 +13,27 @@ application contract without asserting causal or protocol-invariant meaning.
 Sprints 052–100 are complete. C-010 through C-015 form the audited stability,
 operator-decomposition, energy, naturality, and Möbius-compatibility package.
 
+Sprint-101 is complete. The primary-source map classifies C-005 through C-015
+conservatively as classical overlap or close classical consequence pending the
+exact translation audit in Sprint-102.
+
+Sprint-102 is complete. The exact translation audit identifies C-011 through
+C-013 and C-015 as classical Hoeffding/functional-ANOVA equivalences under the
+product hypotheses; C-010 and C-014 are elementary classical consequences.
+
+Sprints 103–110 complete the novelty-selection arc with a documented reset:
+none of C-010–C-015 is novel, and no replacement target passed the gate.
+Sprints 111–120 establish C-016, the finite meet-semilattice projection
+decomposition. C-016 is audited for bounded classical exposition and explicitly
+fails the novelty gate because it is an operator representation of the
+classical semilattice-algebra idempotent decomposition.
+
+Sprints 121–150 are complete. C-017 gives reference-relative perturbation
+bounds, C-018 gives the meet-admissible dependent-information extension, and
+C-019 gives the functorial equivalence between exact projection systems and
+orthogonal semilattice gradings. All three are audited for bounded exposition;
+none is promoted as novel.
+
 This repository is the working laboratory for definitions, proof attempts, dependency tracking, experiments, and sprint records supporting the canonical interaction decomposition manuscript.
 
 ## Working Principle

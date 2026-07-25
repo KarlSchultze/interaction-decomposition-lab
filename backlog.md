@@ -54,3 +54,28 @@
 
 Detailed objectives and closure evidence are recorded in
 `SPRINTS-051-100-PLAN.md`.
+
+## Sprints 101–200
+
+- [ ] Sprints 101–110: map the classical boundary and select a defensible novelty target. *(Sprint-101 source map complete; arc remains active.)*
+- [x] Sprint-102: translate C-010 through C-015 into the classical frameworks.
+- [x] Sprints 103–110: complete the provenance, target-selection, adversarial
+  review, and novelty-reset sequence.
+- [x] Sprints 111–120: define, prove, compare, source-audit, and delimit the
+  finite semilattice projection extension.
+- [x] Sprints 121–130: establish and delimit reference-model perturbation
+  bounds.
+- [x] Sprints 131–140: establish the meet-admissible dependent-information
+  extension.
+- [x] Sprints 141–150: establish and audit the functorial splitting.
+- [ ] Sprints 111–120: extend exact decomposition to finite semilattice projection systems.
+- [ ] Sprints 121–130: develop approximate and defective operator theory.
+- [ ] Sprints 131–140: characterize admissible dependent-measure systems.
+- [ ] Sprints 141–150: test universal properties and functoriality.
+- [ ] Sprints 151–160: establish sparse computational methods or lower bounds.
+- [ ] Sprints 161–170: prove quantitative high-order approximation results.
+- [ ] Sprints 171–180: validate two contrasting application contracts.
+- [ ] Sprints 181–190: prove or reject a genuinely new synthesis consequence.
+- [ ] Sprints 191–200: apply the final proof, novelty, application, and naming gate.
+
+Detailed objectives are recorded in `SPRINTS-101-200-PLAN.md`.
