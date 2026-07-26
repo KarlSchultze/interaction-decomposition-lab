@@ -1,5 +1,25 @@
 # Sprint Log
 
+## Sprint-202
+
+Complete — full voice, structure, proof-visibility, scope, and bibliography
+refinement.
+
+## Sprint-201
+
+Complete — independent Gemini and Claude reviews, separate archives, and
+reconciled disposition.
+
+## Sprints 151–200
+
+- Sprints 151–160: C-020 and deterministic fast-transform implementation.
+- Sprints 161–170: C-021 and the parity obstruction.
+- Sprints 171–180: two bounded synthetic application validations.
+- Sprints 181–190: synthesis attempt and explicit novelty deferral.
+- Sprints 191–200: final proof, provenance, computation, application,
+  exposition, review, release, and naming audits.
+- Sprint-200: reserved final naming not earned.
+
 ## Sprints 121–150
 
 - Sprints 121–130 developed and audited C-017 with explicit incidence-row

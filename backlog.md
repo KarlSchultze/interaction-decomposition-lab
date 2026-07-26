@@ -1,5 +1,13 @@
 # Backlog
 
+## Post-Sprint-202 Priorities
+
+- Complete source audits for C-016 through C-019.
+- Quantify Möbius row-norm growth.
+- Test C-018 on three-or-more-variable dependent systems.
+- Run the application contract on independent public data.
+- Execute `SPRINTS-203-300-PLAN.md`.
+
 ## Foundational
 
 - [x] Establish the glossary and notation register. *(Sprint-001: complete)*
@@ -68,6 +76,38 @@ Detailed objectives and closure evidence are recorded in
 - [x] Sprints 131–140: establish the meet-admissible dependent-information
   extension.
 - [x] Sprints 141–150: establish and audit the functorial splitting.
+- [x] Sprints 151–160: establish the computational baseline and oracle lower
+  bound.
+- [x] Sprints 161–170: establish and delimit the conditional tail estimate.
+- [x] Sprints 171–180: complete bounded synthetic application validation.
+- [x] Sprints 181–190: attempt and defer a genuinely new synthesis.
+- [x] Sprints 191–200: complete the final readiness audit and defer naming.
+- [ ] Sprint-201: obtain distinct Gemini and Claude reviews, archive them, and
+  refine the entire project.
+- [ ] Sprint-202: restructure and reword the project using only
+  `order-before-meaning/books/book1/reader/current/master.md`, the unified
+  current book, as the voice authority while preserving mathematical content
+  and statuses. Exclude `reader/drafts/`, PDF drafts, translations, repository
+  documentation, and earlier editions from voice inference.
+- [ ] After Sprint-202 closes, plan Sprints 203–300 immediately.
+
+## Standing Hundred-Sprint Cycle Rule
+
+For every new hundred-sprint cycle:
+
+- Sprint-`#01` obtains independent Gemini and Claude reviews, archives both
+  reviews separately, reconciles disagreements, resolves actionable findings,
+  and performs an evidence-driven project refinement.
+- Sprint-`#02` performs a second full structural and prose refinement using
+  only `order-before-meaning/books/book1/reader/current/master.md` as the voice
+  authority. Earlier drafts and repository prose remain excluded.
+- Neither cycle-opening sprint may change formulas, hypotheses, provenance, or
+  claim status without separately recorded mathematical evidence.
+- The next cycle is planned only after both opening refinement sprints of the
+  current cycle are genuinely complete.
+- After Sprint-`#02` passes repository-wide verification, commit and push both
+  the canonical and laboratory `main` branches. Do not push between `#01` and
+  `#02`, create a pull request, rewrite history, or rename branches.
 - [ ] Sprints 111–120: extend exact decomposition to finite semilattice projection systems.
 - [ ] Sprints 121–130: develop approximate and defective operator theory.
 - [ ] Sprints 131–140: characterize admissible dependent-measure systems.

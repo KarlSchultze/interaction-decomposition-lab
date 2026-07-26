@@ -50,8 +50,6 @@ These entries have Working status. They do not define causal effects.
 - **D-034 — Pure semilattice projection:**
   `Q_x=sum_(y<=x)mu_L(y,x)E_y`.
 
-## Standing Assumptions
-
 ## Approximate, Dependent, and Categorical Extensions
 
 - **D-035 — Operator defect triple:** the maximum idempotence,
@@ -64,6 +62,20 @@ These entries have Working status. They do not define causal effects.
   indexed projection.
 - **D-039 — Orthogonal L-grading:** an orthogonal direct-sum decomposition
   indexed by the semilattice.
+
+## Computational and Approximation Extensions
+
+- **D-040 — Dense coalition-table model:** all `2^n` values are explicitly
+  available.
+- **D-041 — Value-oracle model:** an algorithm obtains `f(A)` only by querying
+  subsets.
+- **D-042 — Möbius sparsity:** the number of nonzero transform coefficients.
+- **D-043 — Best s-term error:** distance, in a declared norm, to the closest
+  transform supported on at most `s` subsets.
+- **D-044 — Order-k orthogonal truncation:** the sum of components indexed by
+  subsets of size at most `k`.
+
+## Standing Assumptions
 
 - `F` is a field.
 - `V` is a vector space over `F`.

@@ -1,6 +1,46 @@
 # Research Journal
 
+## Sprint-202
+
+The manuscript was rebuilt from the mathematical question outward. The sole
+voice authority was the unified current *Order Before Meaning* manuscript.
+Review findings became visible proofs, narrower scopes, a non-distributive
+example, and explicit unresolved questions.
+
+## Sprint-201
+
+Gemini and Claude independently found no false theorem in C-016 through C-021.
+Their shared concern was evidentiary: the reader needed to be able to reproduce
+the audits.
+
 ## Entries
+
+### Sprints 151–160
+
+C-020 records the classical fast Boolean transform complexity and an
+unrestricted oracle lower bound. The reference implementation passed exact
+rational inversion tests. Sparse recovery was not claimed without a sampling
+and identifiability model.
+
+### Sprints 161–170
+
+C-021 gives a dimension-aware tail estimate under explicit component decay.
+Parity refutes the stronger idea that concentration of output values alone
+forces low interaction order.
+
+### Sprints 171–180
+
+Sparse multilinear and series-reliability protocols passed deterministic
+controls. Protocol changes altered coefficients as expected. The applications
+validate machinery and warnings, not external or causal meaning.
+
+### Sprints 181–200
+
+Two synthesis proof routes reduced the strongest candidate to classical
+semilattice splitting plus elementary norm estimates. No genuinely new
+corollary survived. Final audits found unresolved novelty, external-validation,
+distinct-platform-review, and monograph-readiness conditions. Sprint-200
+therefore deferred reserved final naming.
 
 ### Sprints 121–130
 

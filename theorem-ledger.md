@@ -284,4 +284,26 @@ The following is a non-mathematical schema fixture, not a ledger entry:
 - **History:** Sprints 141–150.
 - **Promotion:** Bounded categorical exposition; novelty deferred.
 
+### C-020: Dense Boolean transform complexity
+
+- **Status:** Audited
+- **Statement:** All Boolean zeta or Möbius coefficients can be computed in
+  `O(n2^n)` arithmetic operations and `O(2^n)` storage; unrestricted exact
+  value-oracle recovery requires `2^n` queries in the worst case.
+- **Definitions:** D-040–D-043.
+- **Evidence:** `proofs/C-020.md`; `experiments/check_fast_mobius.py`.
+- **History:** Sprints 151–160.
+- **Promotion:** Classical computational baseline; no novelty claim.
+
+### C-021: Dimension-aware orthogonal tail bound
+
+- **Status:** Audited
+- **Statement:** Component bounds `||Pi_Af||_2<=C rho^|A|` imply
+  `||f-T_kf||_2^2 <= C^2 sum_(j>k)binom(n,j)rho^(2j)`.
+- **Definitions:** D-044 and the product-space component system.
+- **Evidence:** `proofs/C-021.md`; `quantitative-approximation.md`.
+- **History:** Sprints 161–170.
+- **Promotion:** Conditional classical bound; no structural-decay or novelty
+  claim.
+
 “The LRAK Theorem” is reserved for the final grand theorem and must not be used elsewhere.

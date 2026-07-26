@@ -1,5 +1,9 @@
 # Interaction Decomposition Lab
 
+**Current checkpoint: Sprint-202.** Sprint-201 archives independent Gemini and
+Claude reviews. Sprint-202 records the canonical reconstruction and its sole
+voice authority. The next cycle is in `SPRINTS-203-300-PLAN.md`.
+
 ## Current Research Checkpoint
 
 Sprint-050 is complete. Sprints 021–050 investigate finite set functions and
@@ -33,6 +37,24 @@ bounds, C-018 gives the meet-admissible dependent-information extension, and
 C-019 gives the functorial equivalence between exact projection systems and
 orthogonal semilattice gradings. All three are audited for bounded exposition;
 none is promoted as novel.
+
+Sprints 151–200 are complete. C-020 records the classical dense-transform
+complexity baseline and C-021 records a conditional orthogonal tail bound.
+Synthetic applications validate implementation and protocol sensitivity but
+not external scientific utility. The Sprint-200 readiness gate defers reserved
+final naming.
+
+Sprint-201 is planned for separate Gemini and Claude reviews followed by a
+project-wide refinement. Sprint-202 is planned as a second editorial
+refinement using only the unified current manuscript at
+`order-before-meaning/books/book1/reader/current/master.md` as the voice
+authority. Earlier drafts, translations, PDFs, and repository prose are
+explicitly excluded because they do not reliably represent the author's voice.
+
+This review-then-voice sequence is now the standing rule for every
+hundred-sprint boundary: Sprint-`#01` is the Gemini/Claude review refinement,
+and Sprint-`#02` is the unified-book voice refinement. After `#02` passes full
+verification, both project repositories are committed and pushed on `main`.
 
 This repository is the working laboratory for definitions, proof attempts, dependency tracking, experiments, and sprint records supporting the canonical interaction decomposition manuscript.
 
