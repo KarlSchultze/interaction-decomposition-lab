@@ -1,8 +1,9 @@
 # Interaction Decomposition Lab
 
-**Current checkpoint: Sprint-202.** Sprint-201 archives independent Gemini and
-Claude reviews. Sprint-202 records the canonical reconstruction and its sole
-voice authority. The next cycle is in `SPRINTS-203-300-PLAN.md`.
+**Current checkpoint: Sprint-302.** The 203–300 cycle added C-022 through
+C-024, exact and negative dependent-information tests, a public-data
+application, a reproducibility gate, and a complete findings record. The
+Sprint-301 external review and Sprint-302 voice/disposition gate are complete.
 
 ## Current Research Checkpoint
 

@@ -1,5 +1,14 @@
 # Backlog
 
+## Post-Sprint-300 Gate
+
+- Submit the current packet to Gemini and Claude independently.
+- Reconcile every Sprint-301 finding without treating AI review as expert
+  certification.
+- Apply the Sprint-302 voice pass using only the unified current
+  *Order Before Meaning* manuscript.
+- Rebuild the final PDF, verify both repositories, and push.
+
 ## Post-Sprint-202 Priorities
 
 - Complete source audits for C-016 through C-019.

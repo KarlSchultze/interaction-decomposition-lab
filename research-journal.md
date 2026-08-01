@@ -1,5 +1,26 @@
 # Research Journal
 
+## Sprint-302
+
+The manuscript was corrected where the review found a real omission and then
+read again in the cadence of the unified current *Order Before Meaning* book.
+The pass kept the limitations visible and preserved title deferral.
+
+## Sprint-301
+
+Gemini and Claude independently found no false theorem. Claude identified the
+missing top-element hypothesis in the manuscript's C-023 restatement; Gemini
+forced a cleaner separation between computational vignette and theorem
+validation.
+
+## Sprint-300
+
+The second research cycle closed with three proof-complete additions, an exact
+three-branch information example, a noncommuting control, and a public-data
+application. The application demonstrated exact algebraic reconstruction but
+also showed why the interpretation remains protocol-dependent. The novelty
+gate remains open rather than passed.
+
 ## Sprint-202
 
 The manuscript was rebuilt from the mathematical question outward. The sole

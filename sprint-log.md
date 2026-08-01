@@ -1,5 +1,20 @@
 # Sprint Log
 
+## Sprint-302
+
+Complete — review disposition, scope corrections, and sole-authority voice
+pass.
+
+## Sprint-301
+
+Complete — independent Gemini and Claude reviews archived separately.
+
+## Sprints 203–300
+
+Complete — evidence closure, semilattice representations, stability,
+dependent information, computation, approximation, independent application,
+novelty audit, monograph construction, and final red-team verification.
+
 ## Sprint-202
 
 Complete — full voice, structure, proof-visibility, scope, and bibliography
