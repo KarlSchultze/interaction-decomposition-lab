@@ -221,3 +221,15 @@ reconciled disposition.
 - Established repository architecture.
 - Documented workflow, lifecycle, Definition of Done, and naming policy.
 - Created theorem-neutral ledgers and placeholders.
+## Sprints 303-400
+
+Complete locally. Ninety-eight sprint directories and all corresponding
+canonical surfaces were updated. Research findings and deterministic tests are
+recorded in `cycle-303-400-findings.md` and `experiments/`. Await Sprint-401
+review and Sprint-402 refinement before the next push.
+
+## Sprints 401-402
+
+Gemini and Claude reviews, joint disposition, controlled-noise correction, and
+the sole-authority voice refinement are complete. Repository-wide checkpoints
+were updated and the publication gate passed.

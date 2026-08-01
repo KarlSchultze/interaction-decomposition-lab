@@ -5,7 +5,8 @@ param(
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$plan = Join-Path $canonical 'SPRINTS-203-300-PLAN.md'
+$planName = if ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
+$plan = Join-Path $canonical $planName
 $objectives = @{}
 
 foreach ($line in Get-Content -LiteralPath $plan -Encoding utf8) {
@@ -15,6 +16,8 @@ foreach ($line in Get-Content -LiteralPath $plan -Encoding utf8) {
 }
 $objectives[301] = 'Obtain independent Gemini and Claude reviews of the Sprint-300 packet'
 $objectives[302] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+$objectives[401] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-400 packet'
+$objectives[402] = 'Apply the joint disposition and unified-current Order Before Meaning voice pass'
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -34,6 +37,8 @@ function Result-For([int]$sprint, [string]$objective) {
     switch ($sprint) {
         301 { return 'Gemini and Claude independently found no false theorem; their reports and disposition were archived separately.' }
         302 { return 'The review corrections and sole-authority voice pass were applied without promoting the reserved final title.' }
+        401 { return 'Gemini and Claude independently recommended major revision; their reports and a reasoned disposition were archived separately.' }
+        402 { return 'The reviewers corrections, controlled-noise check, and sole-authority voice pass were applied with novelty and naming deferred.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -44,6 +49,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 271 -and $_ -le 280} { return 'The novelty audit retained only a plausible residual question; no naming promotion was made.' }
         {$_ -ge 281 -and $_ -le 290} { return 'The monograph surface was consolidated and its process history kept outside the main reading path.' }
         {$_ -ge 291 -and $_ -le 300} { return 'The final evidence gate was rerun; mathematical coherence passed while novelty and external-domain gates remain open.' }
+        {$_ -ge 303 -and $_ -le 310} { return 'Every Sprint-301 review obligation was converted into an explicit hypothesis, proof task, or scope limit.' }
+        {$_ -ge 311 -and $_ -le 320} { return 'C-025 proves exact observation-signature merging and an additive perturbation bound without inventing near-signatures.' }
+        {$_ -ge 321 -and $_ -le 330} { return 'C-026 proves the conditional-expectation product law for every finite branch star; incomparable pairs remain the substantive test.' }
+        {$_ -ge 331 -and $_ -le 340} { return 'C-027 expresses useful stability as a target-dependent Mobius budget and records domain-specific uniform thresholds.' }
+        {$_ -ge 341 -and $_ -le 350} { return 'C-028 separates the quadratic explicit-order inversion algorithm from the cost of constructing a transitive closure.' }
+        {$_ -ge 351 -and $_ -le 360} { return 'Anisotropic bounds were checked coordinate by coordinate and kept separate from unproved optimality claims.' }
+        {$_ -ge 361 -and $_ -le 370} { return 'The Wine vignette was rerun across deterministic folds and model choices with exact coalition reconstruction and controls.' }
+        {$_ -ge 371 -and $_ -le 380} { return 'The synthesis gate retained only statements supported by proofs or executable falsification checks.' }
+        {$_ -ge 381 -and $_ -le 390} { return 'The third-cycle results were integrated into the monograph while process history stayed outside the reading path.' }
+        {$_ -ge 391 -and $_ -le 400} { return 'The Sprint-400 evidence gate passed internal coherence and reproducibility; novelty and broad external validity remain open.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }
@@ -98,7 +113,7 @@ $result
 
 ## Evidence
 
-See ``cycle-203-300-findings.md`` and the proof, experiment, application, or
+See ``cycle-$First-$Last-findings.md`` and the proof, experiment, application, or
 monograph artifact associated with this sprint band.
 "@
     [System.IO.File]::WriteAllText((Join-Path $labDirectory 'README.md'), $labBody, $utf8)

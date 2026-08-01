@@ -247,3 +247,17 @@ Sprint-001 established the project glossary, workflow identifier conventions, en
 ### Sprint-000
 
 The project architecture was initialized. No new mathematical theorem was proposed or asserted.
+## Sprints 303-400
+
+C-025 through C-028 close the planned third research cycle. Exact signature
+classes replace an over-broad restriction story; branch stars extend to any
+finite number of mutually independent branches; stability is expressed as a
+target budget; and computational complexity now states its explicit input.
+All executable checks pass. Novelty and broad external validity remain open.
+
+## Sprints 401-402
+
+The external reviews did not overturn the finite algebra. They forced a better
+boundary: classical facts are labeled classical, primitive and cumulative
+errors are separate, lower-rank subspace factors use rank(x), and total cost
+depends on the poset representation. The grand naming decision remains open.

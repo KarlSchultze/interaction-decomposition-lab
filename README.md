@@ -65,4 +65,14 @@ Results move to the manuscript repository only after their definitions, dependen
 
 ## Naming Policy
 
+## Sprint-400 checkpoint
+
+Sprints 303–400 are complete locally. The cycle proves exact observation
+signature coarsening, finite branch-star conditional expectations, useful
+stability budgets, and explicit-poset inversion complexity. Deterministic
+checks and five-fold Wine robustness runs pass. The next review/refinement and
+push gate is Sprints 401–402.
+
+## Naming Policy
+
 “The LRAK Theorem” is reserved for the final grand theorem and must not be used elsewhere.

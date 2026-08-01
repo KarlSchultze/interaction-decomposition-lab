@@ -128,3 +128,9 @@ For every new hundred-sprint cycle:
 - [ ] Sprints 191–200: apply the final proof, novelty, application, and naming gate.
 
 Detailed objectives are recorded in `SPRINTS-101-200-PLAN.md`.
+# Post-Sprint-400 priorities
+
+- Run independent Gemini and Claude review at Sprint-401.
+- Apply the sole-authority unified-book voice pass at Sprint-402.
+- Keep novelty, sharp constants, general commuting-system classification, and
+  external application validity open until direct evidence closes them.
