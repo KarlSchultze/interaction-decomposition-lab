@@ -269,3 +269,10 @@ not always span the entire ambiguity kernel. C-029 now uses the exact
 kernel/image quotient. C-030 and C-031 give rank-dependent amplification and
 input-sensitive cost. The Sprint-500 gate passes internally; novelty remains
 open.
+
+## Sprints 503-600
+
+C-032 characterizes descent between observation quotients by kernel
+preservation. C-033 factors product-poset transforms and amplification budgets.
+C-034 reports recurrence work by supplied comparable pairs. The Sprint-600
+gate passes internally while novelty and the final naming gate remain open.

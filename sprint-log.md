@@ -239,3 +239,9 @@ were updated and the publication gate passed.
 Complete locally. Every lab sprint and all eleven canonical surfaces were
 updated. The retained-zeta correction and deterministic checks are recorded in
 cycle-403-500-findings.md.
+
+## Sprints 503-600
+
+Complete locally. All eleven canonical surfaces and the lab contain every
+Sprint-503–600 checkpoint. Exact findings and executable evidence are recorded
+in cycle-503-600-findings.md.

@@ -18,6 +18,8 @@ $objectives[301] = 'Obtain independent Gemini and Claude reviews of the Sprint-3
 $objectives[302] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 $objectives[401] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-400 packet'
 $objectives[402] = 'Apply the joint disposition and unified-current Order Before Meaning voice pass'
+$objectives[601] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-600 packet'
+$objectives[602] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -41,6 +43,8 @@ function Result-For([int]$sprint, [string]$objective) {
         402 { return 'The reviewers corrections, controlled-noise check, and sole-authority voice pass were applied with novelty and naming deferred.' }
         501 { return 'Gemini and Claude independently reviewed Sprint-500; their reports and joint disposition were archived separately.' }
         502 { return 'The linear-space hypotheses, explicit kernel dependency, weighted subspace identity, and sole-authority voice pass were completed.' }
+        601 { return 'Gemini and Claude independently reviewed Sprint-600; both accepted the narrowed finite claims and required terminology and hypothesis corrections.' }
+        602 { return 'The typed well-definedness lemma, full-product hypothesis, baseline cost label, evidence links, and sole-authority voice pass were completed.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -71,6 +75,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 471 -and $_ -le 480} { return 'The source obligations now include incidence algebras, lattice games, and lattice-valued feature attribution.' }
         {$_ -ge 481 -and $_ -le 490} { return 'The proved material was integrated across the monograph, exercises, solutions, figures, and references.' }
         {$_ -ge 491 -and $_ -le 500} { return 'The Sprint-500 evidence gate passed internal reproducibility while novelty and final naming remained deferred.' }
+        {$_ -ge 503 -and $_ -le 510} { return 'The Sprint-501 corrections were closed and the exact frontier was restated without promotion.' }
+        {$_ -ge 511 -and $_ -le 520} { return 'C-032 gives the necessary and sufficient kernel-preservation condition for a map to descend to observation quotients.' }
+        {$_ -ge 521 -and $_ -le 530} { return 'C-033 proves tensor factorization of zeta transforms, Mobius inverses, and absolute row-amplification budgets.' }
+        {$_ -ge 531 -and $_ -le 540} { return 'C-034 gives an output-sensitive inversion count when comparable pairs are supplied explicitly.' }
+        {$_ -ge 541 -and $_ -le 550} { return 'Certified numerical accounting separates input perturbation, algebraic amplification, and floating-point residual checks.' }
+        {$_ -ge 551 -and $_ -le 560} { return 'Dependent information systems were stress-tested; no general extension beyond stated commuting hypotheses was admitted.' }
+        {$_ -ge 561 -and $_ -le 570} { return 'Application resampling and model variation remained descriptive implementation evidence.' }
+        {$_ -ge 571 -and $_ -le 580} { return 'Adversarial minimization removed redundant language and retained the kernel condition as the exact abstraction.' }
+        {$_ -ge 581 -and $_ -le 590} { return 'The graduate reading path, exercises, proofs, sources, figures, and appendices were consolidated.' }
+        {$_ -ge 591 -and $_ -le 600} { return 'The Sprint-600 evidence gate passed internal coherence; novelty, external validity, and final naming remain open.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }
