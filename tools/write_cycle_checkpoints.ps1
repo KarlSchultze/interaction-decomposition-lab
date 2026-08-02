@@ -5,7 +5,7 @@ param(
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$planName = if ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
+$planName = if ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
 $plan = Join-Path $canonical $planName
 $objectives = @{}
 
@@ -20,6 +20,8 @@ $objectives[401] = 'Obtain and reconcile independent Gemini and Claude reviews o
 $objectives[402] = 'Apply the joint disposition and unified-current Order Before Meaning voice pass'
 $objectives[601] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-600 packet'
 $objectives[602] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+$objectives[701] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-700 packet'
+$objectives[702] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -45,6 +47,8 @@ function Result-For([int]$sprint, [string]$objective) {
         502 { return 'The linear-space hypotheses, explicit kernel dependency, weighted subspace identity, and sole-authority voice pass were completed.' }
         601 { return 'Gemini and Claude independently reviewed Sprint-600; both accepted the narrowed finite claims and required terminology and hypothesis corrections.' }
         602 { return 'The typed well-definedness lemma, full-product hypothesis, baseline cost label, evidence links, and sole-authority voice pass were completed.' }
+        701 { return 'Gemini and Claude independently reviewed Sprint-700; their reports and a reasoned disposition were archived separately.' }
+        702 { return 'Exact-kernel typing, componentwise order, deleted-element notation, unit-cost assumptions, citation obligations, and the sole-authority voice pass were completed.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -85,6 +89,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 571 -and $_ -le 580} { return 'Adversarial minimization removed redundant language and retained the kernel condition as the exact abstraction.' }
         {$_ -ge 581 -and $_ -le 590} { return 'The graduate reading path, exercises, proofs, sources, figures, and appendices were consolidated.' }
         {$_ -ge 591 -and $_ -le 600} { return 'The Sprint-600 evidence gate passed internal coherence; novelty, external validity, and final naming remain open.' }
+        {$_ -ge 603 -and $_ -le 610} { return 'The Sprint-601 review obligations were closed and the factorization diagram was checked with all spaces and maps typed.' }
+        {$_ -ge 611 -and $_ -le 620} { return 'C-035 proves that quotient descent respects identities and composition whenever the stated kernel conditions hold.' }
+        {$_ -ge 621 -and $_ -le 630} { return 'C-036 extends product-poset transform and absolute-row factorization to any finite number of full Cartesian factors.' }
+        {$_ -ge 631 -and $_ -le 640} { return 'C-037 supplies a deleted-element counterexample showing why full Cartesian-product hypotheses cannot be dropped.' }
+        {$_ -ge 641 -and $_ -le 650} { return 'C-038 separates direct comparable-pair recurrence cost from the fast Boolean transform count.' }
+        {$_ -ge 651 -and $_ -le 660} { return 'Certified residual checks distinguish exact algebra, input amplification, and floating-point implementation error.' }
+        {$_ -ge 661 -and $_ -le 670} { return 'Dependent-system obstruction examples preserve the boundary between commuting special cases and unsupported general claims.' }
+        {$_ -ge 671 -and $_ -le 680} { return 'Robustness checks remain descriptive application evidence and do not imply broad external validity.' }
+        {$_ -ge 681 -and $_ -le 690} { return 'The graduate reading path, exercises, solutions, sources, figures, and appendices were audited together.' }
+        {$_ -ge 691 -and $_ -le 700} { return 'The Sprint-700 evidence gate passed internal coherence and reproducibility; novelty, external validity, and final naming remain open.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }
