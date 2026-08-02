@@ -261,3 +261,11 @@ The external reviews did not overturn the finite algebra. They forced a better
 boundary: classical facts are labeled classical, primitive and cumulative
 errors are separate, lower-rank subspace factors use rank(x), and total cost
 depends on the poset representation. The grand naming decision remains open.
+
+## Sprints 403-500
+
+The retained-zeta audit found a necessary correction: repeated signatures do
+not always span the entire ambiguity kernel. C-029 now uses the exact
+kernel/image quotient. C-030 and C-031 give rank-dependent amplification and
+input-sensitive cost. The Sprint-500 gate passes internally; novelty remains
+open.

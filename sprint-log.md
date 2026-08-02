@@ -233,3 +233,9 @@ review and Sprint-402 refinement before the next push.
 Gemini and Claude reviews, joint disposition, controlled-noise correction, and
 the sole-authority voice refinement are complete. Repository-wide checkpoints
 were updated and the publication gate passed.
+
+## Sprints 403-500
+
+Complete locally. Every lab sprint and all eleven canonical surfaces were
+updated. The retained-zeta correction and deterministic checks are recorded in
+cycle-403-500-findings.md.

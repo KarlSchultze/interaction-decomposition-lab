@@ -5,7 +5,7 @@ param(
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$planName = if ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
+$planName = if ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
 $plan = Join-Path $canonical $planName
 $objectives = @{}
 
@@ -39,6 +39,8 @@ function Result-For([int]$sprint, [string]$objective) {
         302 { return 'The review corrections and sole-authority voice pass were applied without promoting the reserved final title.' }
         401 { return 'Gemini and Claude independently recommended major revision; their reports and a reasoned disposition were archived separately.' }
         402 { return 'The reviewers corrections, controlled-noise check, and sole-authority voice pass were applied with novelty and naming deferred.' }
+        501 { return 'Gemini and Claude independently reviewed Sprint-500; their reports and joint disposition were archived separately.' }
+        502 { return 'The linear-space hypotheses, explicit kernel dependency, weighted subspace identity, and sole-authority voice pass were completed.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -59,6 +61,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 371 -and $_ -le 380} { return 'The synthesis gate retained only statements supported by proofs or executable falsification checks.' }
         {$_ -ge 381 -and $_ -le 390} { return 'The third-cycle results were integrated into the monograph while process history stayed outside the reading path.' }
         {$_ -ge 391 -and $_ -le 400} { return 'The Sprint-400 evidence gate passed internal coherence and reproducibility; novelty and broad external validity remain open.' }
+        {$_ -ge 403 -and $_ -le 410} { return 'The review corrections were converted into explicit retained-zeta linear-map definitions and falsifiable obligations.' }
+        {$_ -ge 411 -and $_ -le 420} { return 'C-029 identifies the observable quotient as the retained-zeta column space and its ambiguity as the kernel.' }
+        {$_ -ge 421 -and $_ -le 430} { return 'C-030 derives the Boolean and subspace amplification products rank by rank without asserting sharp perturbation constants.' }
+        {$_ -ge 431 -and $_ -le 440} { return 'C-031 reports reachability, relation materialization, and inversion costs separately for each finite-poset input model.' }
+        {$_ -ge 441 -and $_ -le 450} { return 'Anisotropic budgets and adversarial signs were tested; sufficient bounds remain distinct from optimal constants.' }
+        {$_ -ge 451 -and $_ -le 460} { return 'Independent branch systems were aligned with conditional-independence language and kept outside general classification claims.' }
+        {$_ -ge 461 -and $_ -le 470} { return 'Small-poset and finite-partition counterexample searches passed the narrow claims and rejected broader variants.' }
+        {$_ -ge 471 -and $_ -le 480} { return 'The source obligations now include incidence algebras, lattice games, and lattice-valued feature attribution.' }
+        {$_ -ge 481 -and $_ -le 490} { return 'The proved material was integrated across the monograph, exercises, solutions, figures, and references.' }
+        {$_ -ge 491 -and $_ -le 500} { return 'The Sprint-500 evidence gate passed internal reproducibility while novelty and final naming remained deferred.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }
