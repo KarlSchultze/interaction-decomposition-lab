@@ -2,6 +2,8 @@
 
 Current local checkpoint: Sprint-700. C-035 through C-038 cover quotient-map composition, finite many-factor product identities, a deleted-element obstruction, and exact counts for named Boolean transforms. Publication waits for the Sprint-701/702 gate.
 
+Current local checkpoint: Sprint-800. C-039 through C-042 cover representative sensitivity, perturbed finite products, inherited-subposet recomputation, and Boolean down-set transforms. Publication waits for Sprint-801/802.
+
 **Current checkpoint: Sprint-302.** The 203–300 cycle added C-022 through
 C-024, exact and negative dependent-information tests, a public-data
 application, a reproducibility gate, and a complete findings record. The

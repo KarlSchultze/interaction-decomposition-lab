@@ -5,7 +5,7 @@ param(
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$planName = if ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
+$planName = if ($First -ge 703) { 'SPRINTS-703-800-PLAN.md' } elseif ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
 $plan = Join-Path $canonical $planName
 $objectives = @{}
 
@@ -22,6 +22,8 @@ $objectives[601] = 'Obtain and reconcile independent Gemini and Claude reviews o
 $objectives[602] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 $objectives[701] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-700 packet'
 $objectives[702] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+$objectives[801] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-800 packet'
+$objectives[802] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -49,6 +51,8 @@ function Result-For([int]$sprint, [string]$objective) {
         602 { return 'The typed well-definedness lemma, full-product hypothesis, baseline cost label, evidence links, and sole-authority voice pass were completed.' }
         701 { return 'Gemini and Claude independently reviewed Sprint-700; their reports and a reasoned disposition were archived separately.' }
         702 { return 'Exact-kernel typing, componentwise order, deleted-element notation, unit-cost assumptions, citation obligations, and the sole-authority voice pass were completed.' }
+        801 { return 'Gemini and Claude independently reviewed Sprint-800; their reports and a reasoned disposition were archived separately.' }
+        802 { return 'The exact descent obstruction, named tensor norms, induced-order language, sharp update count, and sole-authority voice pass were completed.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -99,6 +103,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 671 -and $_ -le 680} { return 'Robustness checks remain descriptive application evidence and do not imply broad external validity.' }
         {$_ -ge 681 -and $_ -le 690} { return 'The graduate reading path, exercises, solutions, sources, figures, and appendices were audited together.' }
         {$_ -ge 691 -and $_ -le 700} { return 'The Sprint-700 evidence gate passed internal coherence and reproducibility; novelty, external validity, and final naming remain open.' }
+        {$_ -ge 703 -and $_ -le 710} { return 'The Sprint-701 corrections were closed and converted into typed hypotheses, source obligations, and counterexample tests.' }
+        {$_ -ge 711 -and $_ -le 720} { return 'C-039 replaces false approximate quotient descent with a bounded representative-sensitivity statement.' }
+        {$_ -ge 721 -and $_ -le 730} { return 'C-040 gives a telescoping operator-norm bound for perturbations of finite Kronecker products.' }
+        {$_ -ge 731 -and $_ -le 740} { return 'C-041 records the exact inverse-matrix recomputation rule for inherited finite subposets.' }
+        {$_ -ge 741 -and $_ -le 750} { return 'C-042 gives a restricted fast zeta and Möbius transform on Boolean down-sets with an explicit update count.' }
+        {$_ -ge 751 -and $_ -le 760} { return 'Exact arithmetic and floating-point residual certificates were separated and rerun.' }
+        {$_ -ge 761 -and $_ -le 770} { return 'Approximate and dependent countermodels were used to reject unsupported categorical and probabilistic extensions.' }
+        {$_ -ge 771 -and $_ -le 780} { return 'Application robustness remained descriptive and was kept separate from theorem evidence.' }
+        {$_ -ge 781 -and $_ -le 790} { return 'The monograph, exercises, solutions, figures, appendices, and sources were audited as one reading system.' }
+        {$_ -ge 791 -and $_ -le 800} { return 'The Sprint-800 evidence gate passed internal coherence and reproducibility; novelty, external validity, and final naming remain open.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }
