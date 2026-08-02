@@ -4,6 +4,12 @@ Current local checkpoint: Sprint-700. C-035 through C-038 cover quotient-map com
 
 Current local checkpoint: Sprint-800. C-039 through C-042 cover representative sensitivity, perturbed finite products, inherited-subposet recomputation, and Boolean down-set transforms. Publication waits for Sprint-801/802.
 
+Current local checkpoint: Sprint-900. C-043 through C-046 cover zero-restriction descent, relative tensor perturbation, Boolean down-set closure, and rank-truncated update counts. Publication waits for Sprint-901/902.
+
+The Sprint-803-900 record is now condensed: ten integrated deliverables occupy 803-812, followed by 88 compact evidence checkpoints in eight arcs. Mathematical results and publication policy are unchanged.
+
+Sprint-901/902 is complete: separate reviews, disposition, restricted-norm clarification, tensor/subposet hypothesis refinements, exact down-set count, and sole-authority voice pass are archived and verified.
+
 **Current checkpoint: Sprint-302.** The 203–300 cycle added C-022 through
 C-024, exact and negative dependent-information tests, a public-data
 application, a reproducibility gate, and a complete findings record. The

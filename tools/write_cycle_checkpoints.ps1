@@ -5,7 +5,7 @@ param(
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$planName = if ($First -ge 703) { 'SPRINTS-703-800-PLAN.md' } elseif ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
+$planName = if ($First -ge 803) { 'SPRINTS-803-900-PLAN.md' } elseif ($First -ge 703) { 'SPRINTS-703-800-PLAN.md' } elseif ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
 $plan = Join-Path $canonical $planName
 $objectives = @{}
 
@@ -24,6 +24,8 @@ $objectives[701] = 'Obtain and reconcile independent Gemini and Claude reviews o
 $objectives[702] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 $objectives[801] = 'Obtain and reconcile independent Gemini and Claude reviews of the Sprint-800 packet'
 $objectives[802] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+$objectives[901] = 'Obtain and reconcile independent Gemini and Claude reviews of the condensed Sprint-900 packet'
+$objectives[902] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -53,6 +55,8 @@ function Result-For([int]$sprint, [string]$objective) {
         702 { return 'Exact-kernel typing, componentwise order, deleted-element notation, unit-cost assumptions, citation obligations, and the sole-authority voice pass were completed.' }
         801 { return 'Gemini and Claude independently reviewed Sprint-800; their reports and a reasoned disposition were archived separately.' }
         802 { return 'The exact descent obstruction, named tensor norms, induced-order language, sharp update count, and sole-authority voice pass were completed.' }
+        901 { return 'Gemini and Claude independently reviewed the condensed Sprint-900 packet; their reports and a reasoned disposition were archived.' }
+        902 { return 'Restricted-norm notation, tensor dimensions, subposet inversion language, exact down-set counts, and the sole-authority voice pass were completed.' }
         {$_ -ge 203 -and $_ -le 210} { return 'Evidence status was made explicit; unresolved source and validation obligations remain visible.' }
         {$_ -ge 211 -and $_ -le 220} { return 'The representation analysis was incorporated into C-022/C-023 and the cycle findings.' }
         {$_ -ge 221 -and $_ -le 230} { return 'The stability analysis now separates algebraic validity from domain-dependent Möbius amplification.' }
@@ -113,6 +117,16 @@ function Result-For([int]$sprint, [string]$objective) {
         {$_ -ge 771 -and $_ -le 780} { return 'Application robustness remained descriptive and was kept separate from theorem evidence.' }
         {$_ -ge 781 -and $_ -le 790} { return 'The monograph, exercises, solutions, figures, appendices, and sources were audited as one reading system.' }
         {$_ -ge 791 -and $_ -le 800} { return 'The Sprint-800 evidence gate passed internal coherence and reproducibility; novelty, external validity, and final naming remain open.' }
+        {$_ -ge 803 -and $_ -le 810} { return 'The Sprint-801 corrections were closed and translated into exact norm, order, and cost hypotheses.' }
+        {$_ -ge 811 -and $_ -le 820} { return 'C-043 identifies exact quotient descent with zero restricted observation seminorm.' }
+        {$_ -ge 821 -and $_ -le 830} { return 'C-044 converts finite factorwise relative errors into a product-form tensor perturbation bound.' }
+        {$_ -ge 831 -and $_ -le 840} { return 'C-045 proves that finite unions and intersections of Boolean down-sets remain down-sets.' }
+        {$_ -ge 841 -and $_ -le 850} { return 'C-046 gives exact sizes and internal-cover update counts for rank-truncated Boolean down-sets.' }
+        {$_ -ge 851 -and $_ -le 860} { return 'Exact and floating-point certificates were rerun against the sharper formulas.' }
+        {$_ -ge 861 -and $_ -le 870} { return 'Countermodels rejected nonzero descent, nonmultiplicative norm, and non-down-set variants.' }
+        {$_ -ge 871 -and $_ -le 880} { return 'Application sensitivity checks remained descriptive and separate from theorem evidence.' }
+        {$_ -ge 881 -and $_ -le 890} { return 'The graduate reading system and source obligations were audited together.' }
+        {$_ -ge 891 -and $_ -le 900} { return 'The Sprint-900 evidence gate passed internal coherence and reproducibility; novelty, external validity, and final naming remain open.' }
         default { return "The objective was reviewed and recorded: $objective" }
     }
 }

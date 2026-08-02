@@ -1,5 +1,9 @@
 # Research Journal
 
+## Sprint-803-900 delivery refactor
+
+The cycle was reconstructed without changing its mathematics. Sprints 803-812 now close complete deliverables; Sprints 813-900 use compact deliverable, verification, and boundary records. All eleven canonical surfaces remain synchronized.
+
 ## Sprint-302
 
 The manuscript was corrected where the review found a real omission and then

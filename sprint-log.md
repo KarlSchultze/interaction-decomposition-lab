@@ -1,5 +1,11 @@
 # Sprint Log
 
+## Sprint-803-900 refactor
+
+- Replaced clause-level expansion with ten integrated milestones and 88 compact evidence checkpoints.
+- Preserved all mathematical findings and repository surfaces.
+- Publication remains deferred to Sprint-901/902.
+
 ## Sprint-302
 
 Complete — review disposition, scope corrections, and sole-authority voice
