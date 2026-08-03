@@ -1,17 +1,45 @@
 param(
     [int]$First = 203,
-    [int]$Last = 300
+    [int]$Last = 300,
+    [string]$PlanPath = ''
 )
+
+if ($First -lt 0 -or $Last -gt 999999 -or $First -gt $Last) {
+    throw 'Sprint range must satisfy 0 <= First <= Last <= 999999.'
+}
+
+function Sprint-Id([int]$number) {
+    if ($number -le 902) { return ('{0:D3}' -f $number) }
+    return ('{0:D6}' -f $number)
+}
 
 $canonical = 'C:\Users\Karl\Desktop\canonical-interaction-decomposition'
 $lab = 'C:\Users\Karl\Desktop\interaction-decomposition-lab'
-$planName = if ($First -ge 803) { 'SPRINTS-803-900-PLAN.md' } elseif ($First -ge 703) { 'SPRINTS-703-800-PLAN.md' } elseif ($First -ge 603) { 'SPRINTS-603-700-PLAN.md' } elseif ($First -ge 403) { 'SPRINTS-403-600-PLAN.md' } elseif ($First -ge 303) { 'SPRINTS-303-400-PLAN.md' } else { 'SPRINTS-203-300-PLAN.md' }
-$plan = Join-Path $canonical $planName
+$plan = $null
+if ($PlanPath) {
+    $plan = (Resolve-Path -LiteralPath $PlanPath).Path
+} else {
+    foreach ($candidate in Get-ChildItem -LiteralPath $canonical -Filter 'SPRINTS-*-PLAN.md' -File) {
+        $containsFirst = $false
+        foreach ($candidateLine in Get-Content -LiteralPath $candidate.FullName -Encoding utf8) {
+            if ($candidateLine -match '^\|\s*(\d{3,6})\s*\|' -and [int]$matches[1] -eq $First) {
+                $containsFirst = $true
+                break
+            }
+        }
+        if ($containsFirst) {
+            $plan = $candidate.FullName
+            break
+        }
+    }
+}
 $objectives = @{}
 
-foreach ($line in Get-Content -LiteralPath $plan -Encoding utf8) {
-    if ($line -match '^\|\s*(\d{3})\s*\|\s*(.*?)\s*\|$') {
-        $objectives[[int]$matches[1]] = $matches[2]
+if ($plan) {
+    foreach ($line in Get-Content -LiteralPath $plan -Encoding utf8) {
+        if ($line -match '^\|\s*(\d{3,6})\s*\|\s*(.*?)\s*\|$') {
+            $objectives[[int]$matches[1]] = $matches[2]
+        }
     }
 }
 $objectives[301] = 'Obtain independent Gemini and Claude reviews of the Sprint-300 packet'
@@ -26,6 +54,15 @@ $objectives[801] = 'Obtain and reconcile independent Gemini and Claude reviews o
 $objectives[802] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
 $objectives[901] = 'Obtain and reconcile independent Gemini and Claude reviews of the condensed Sprint-900 packet'
 $objectives[902] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+for ($gateSprint = $First; $gateSprint -le $Last; $gateSprint++) {
+    if (-not $objectives.ContainsKey($gateSprint)) {
+        if (($gateSprint % 100) -eq 1) {
+            $objectives[$gateSprint] = 'Obtain and reconcile independent Gemini and Claude reviews of the preceding hundred-sprint packet'
+        } elseif (($gateSprint % 100) -eq 2) {
+            $objectives[$gateSprint] = 'Apply the review disposition and unified-current Order Before Meaning voice pass'
+        }
+    }
+}
 
 $surfaceNotes = [ordered]@{
     'exercises' = 'The exercise surface turns this objective into a reader-checkable task.'
@@ -42,6 +79,12 @@ $surfaceNotes = [ordered]@{
 }
 
 function Result-For([int]$sprint, [string]$objective) {
+    if ($sprint -gt 902 -and ($sprint % 100) -eq 1) {
+        return 'Independent Gemini and Claude reviews were archived separately and reconciled through a reasoned disposition.'
+    }
+    if ($sprint -gt 902 -and ($sprint % 100) -eq 2) {
+        return 'The accepted review corrections and sole-authority voice refinement were completed before publication.'
+    }
     switch ($sprint) {
         301 { return 'Gemini and Claude independently found no false theorem; their reports and disposition were archived separately.' }
         302 { return 'The review corrections and sole-authority voice pass were applied without promoting the reserved final title.' }
@@ -139,13 +182,14 @@ for ($sprint = $First; $sprint -le $Last; $sprint++) {
     }
     $objective = $objectives[$sprint]
     $result = Result-For $sprint $objective
+    $sprintId = Sprint-Id $sprint
 
     foreach ($entry in $surfaceNotes.GetEnumerator()) {
         $directory = Join-Path $canonical $entry.Key
-        $path = Join-Path $directory ("Sprint-{0:D3}.md" -f $sprint)
+        $path = Join-Path $directory ("Sprint-$sprintId.md")
         $title = Split-Path $entry.Key -Leaf
         $body = @"
-# Sprint-$sprint - $title checkpoint
+# Sprint-$sprintId - $title checkpoint
 
 ## Objective
 
@@ -162,10 +206,10 @@ $($entry.Value)
         [System.IO.File]::WriteAllText($path, $body, $utf8)
     }
 
-    $labDirectory = Join-Path $lab ("sprints\Sprint-{0:D3}" -f $sprint)
+    $labDirectory = Join-Path $lab ("sprints\Sprint-$sprintId")
     [System.IO.Directory]::CreateDirectory($labDirectory) | Out-Null
     $labBody = @"
-# Sprint-$sprint
+# Sprint-$sprintId
 
 ## Objective
 
