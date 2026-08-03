@@ -307,3 +307,11 @@ The following is a non-mathematical schema fixture, not a ledger entry:
   claim.
 
 “The LRAK Theorem” is reserved for the final grand theorem and must not be used elsewhere.
+# Sprint-001100 additions
+
+- C-051: finite-cover restriction-difference equalizer, proved as a standard pointwise gluing fact.
+- C-052: strictly positive weighted-consensus contraction with induced local inversion bounds, proved as finite-dimensional projection.
+- C-053: lower-ideal cover-refinement naturality, proved under same-domain coverage and inherited orders.
+- C-054: exact `N-|P|` representative-comparison certificate count and declared-input local recurrence work, proved within the stated scheme.
+
+None is promoted as historically novel. The next decision gate is Sprint-001101/001102.

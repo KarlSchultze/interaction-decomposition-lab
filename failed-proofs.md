@@ -9,3 +9,9 @@ Each future record should identify the target statement, assumptions, failure po
 ## Sprint-008 Review
 
 No failed proof attempt was encountered for C-001. This note records that the file was reviewed; it is not a claim that alternative proofs cannot fail.
+# Sprint-001100 rejected variants
+
+- C-051 without coverage: rejected because restriction is not injective on functions supported outside the chart union.
+- C-052 with zero or negative weights: rejected because the stated weighted inner product and unique projection are lost.
+- C-053 for a refinement that does not cover the same poset: rejected because global gluing cannot be recovered.
+- C-054 as a universal lower bound: rejected because `N-|P|` is exact only for the declared representative-comparison certificate, not every possible encoding or randomized algorithm.

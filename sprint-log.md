@@ -354,3 +354,106 @@ in cycle-503-600-findings.md.
 | 000998 | Complete | Sprint-001000 evidence gate: integrate manuscript and pedagogy. |
 | 000999 | Complete | Sprint-001000 evidence gate: build and visually inspect Sprint-001000 monograph. |
 | 001000 | Complete | Sprint-001000 evidence gate: close Sprint-001000 locally without reserved-title promotion. |
+
+## Per-sprint completion ledger, 001003-001100
+
+| Sprint | Status | Increment |
+|---:|---|---|
+| 001003 | Complete | Review closure and novelty frontier: freeze the corrected definitions. |
+| 001004 | Complete | Review closure and novelty frontier: map inherited Mobius-coefficient sources. |
+| 001005 | Complete | Review closure and novelty frontier: map pointwise gluing sources. |
+| 001006 | Complete | Review closure and novelty frontier: map projection-consensus sources. |
+| 001007 | Complete | Review closure and novelty frontier: map product-poset sources. |
+| 001008 | Complete | Review closure and novelty frontier: separate standard lemmas from residual questions. |
+| 001009 | Complete | Review closure and novelty frontier: formalize the next claim dependency graph. |
+| 001010 | Complete | Review closure and novelty frontier: design minimal positive fixtures. |
+| 001011 | Complete | Review closure and novelty frontier: design minimal negative fixtures. |
+| 001012 | Complete | Review closure and novelty frontier: freeze the C-051-C-054 intake ledger. |
+| 001013 | Complete | Candidate C-051 - cover equalizer sequence: state the restriction and difference maps. |
+| 001014 | Complete | Candidate C-051 - cover equalizer sequence: type every direct-sum space. |
+| 001015 | Complete | Candidate C-051 - cover equalizer sequence: prove the restriction image lies in the overlap kernel. |
+| 001016 | Complete | Candidate C-051 - cover equalizer sequence: prove compatible families glue pointwise. |
+| 001017 | Complete | Candidate C-051 - cover equalizer sequence: prove exactness at the chart-data term. |
+| 001018 | Complete | Candidate C-051 - cover equalizer sequence: identify failure without coverage. |
+| 001019 | Complete | Candidate C-051 - cover equalizer sequence: identify failure with inconsistent overlaps. |
+| 001020 | Complete | Candidate C-051 - cover equalizer sequence: verify small finite covers. |
+| 001021 | Complete | Candidate C-051 - cover equalizer sequence: write exercises and solutions. |
+| 001022 | Complete | Candidate C-051 - cover equalizer sequence: submit C-051 to the promotion gate. |
+| 001023 | Complete | Candidate C-052 - weighted consensus stability: define weighted repeated-observation geometry. |
+| 001024 | Complete | Candidate C-052 - weighted consensus stability: derive the weighted projection formula. |
+| 001025 | Complete | Candidate C-052 - weighted consensus stability: prove contraction in the weighted norm. |
+| 001026 | Complete | Candidate C-052 - weighted consensus stability: transport corrected errors through local inversion. |
+| 001027 | Complete | Candidate C-052 - weighted consensus stability: derive a cover-level quadratic bound. |
+| 001028 | Complete | Candidate C-052 - weighted consensus stability: separate conditioning from overlap inconsistency. |
+| 001029 | Complete | Candidate C-052 - weighted consensus stability: construct adversarial weights. |
+| 001030 | Complete | Candidate C-052 - weighted consensus stability: test zero and singular-weight boundaries. |
+| 001031 | Complete | Candidate C-052 - weighted consensus stability: write exercises and solutions. |
+| 001032 | Complete | Candidate C-052 - weighted consensus stability: submit C-052 to the promotion gate. |
+| 001033 | Complete | Candidate C-053 - refinement naturality: define refinement of lower-ideal covers. |
+| 001034 | Complete | Candidate C-053 - refinement naturality: define coarse and refined restriction maps. |
+| 001035 | Complete | Candidate C-053 - refinement naturality: prove cumulative data commute with refinement. |
+| 001036 | Complete | Candidate C-053 - refinement naturality: prove compatible gluing commutes with refinement. |
+| 001037 | Complete | Candidate C-053 - refinement naturality: prove local inversion commutes with refinement. |
+| 001038 | Complete | Candidate C-053 - refinement naturality: test redundant charts. |
+| 001039 | Complete | Candidate C-053 - refinement naturality: test disconnected refinements. |
+| 001040 | Complete | Candidate C-053 - refinement naturality: find failure for non-cover families. |
+| 001041 | Complete | Candidate C-053 - refinement naturality: write exercises and solutions. |
+| 001042 | Complete | Candidate C-053 - refinement naturality: submit C-053 to the promotion gate. |
+| 001043 | Complete | Candidate C-054 - sparse overlap complexity: define the chart-overlap incidence graph. |
+| 001044 | Complete | Candidate C-054 - sparse overlap complexity: count restriction output size. |
+| 001045 | Complete | Candidate C-054 - sparse overlap complexity: count equality constraints. |
+| 001046 | Complete | Candidate C-054 - sparse overlap complexity: derive baseline verification work. |
+| 001047 | Complete | Candidate C-054 - sparse overlap complexity: derive local inversion work. |
+| 001048 | Complete | Candidate C-054 - sparse overlap complexity: separate materialization and arithmetic costs. |
+| 001049 | Complete | Candidate C-054 - sparse overlap complexity: analyze bounded-overlap covers. |
+| 001050 | Complete | Candidate C-054 - sparse overlap complexity: construct dense-overlap controls. |
+| 001051 | Complete | Candidate C-054 - sparse overlap complexity: write complexity exercises and solutions. |
+| 001052 | Complete | Candidate C-054 - sparse overlap complexity: submit C-054 to the promotion gate. |
+| 001053 | Complete | Algorithms and certificates: specify exact covered-inversion input. |
+| 001054 | Complete | Algorithms and certificates: implement equalizer assembly. |
+| 001055 | Complete | Algorithms and certificates: implement weighted consensus correction. |
+| 001056 | Complete | Algorithms and certificates: implement refinement checks. |
+| 001057 | Complete | Algorithms and certificates: implement sparse overlap counting. |
+| 001058 | Complete | Algorithms and certificates: emit reconstruction certificates. |
+| 001059 | Complete | Algorithms and certificates: emit compatibility certificates. |
+| 001060 | Complete | Algorithms and certificates: benchmark structured Boolean covers. |
+| 001061 | Complete | Algorithms and certificates: benchmark general finite-poset covers. |
+| 001062 | Complete | Algorithms and certificates: close the executable evidence packet. |
+| 001063 | Complete | Necessity and falsification: enumerate small finite posets. |
+| 001064 | Complete | Necessity and falsification: enumerate lower-ideal covers. |
+| 001065 | Complete | Necessity and falsification: search equalizer failures. |
+| 001066 | Complete | Necessity and falsification: search weighted-bound failures. |
+| 001067 | Complete | Necessity and falsification: search refinement failures. |
+| 001068 | Complete | Necessity and falsification: search complexity-model failures. |
+| 001069 | Complete | Necessity and falsification: minimize every witness. |
+| 001070 | Complete | Necessity and falsification: link every hypothesis to a witness. |
+| 001071 | Complete | Necessity and falsification: withdraw every overbroad variant. |
+| 001072 | Complete | Necessity and falsification: close the falsification ledger. |
+| 001073 | Complete | Application and interpretation: select a distributed cumulative-data example. |
+| 001074 | Complete | Application and interpretation: freeze its descriptive contract. |
+| 001075 | Complete | Application and interpretation: construct its local charts. |
+| 001076 | Complete | Application and interpretation: measure exact overlap consistency. |
+| 001077 | Complete | Application and interpretation: run local and centralized inversion. |
+| 001078 | Complete | Application and interpretation: inject controlled overlap corruption. |
+| 001079 | Complete | Application and interpretation: apply weighted correction. |
+| 001080 | Complete | Application and interpretation: compare work and communication counts. |
+| 001081 | Complete | Application and interpretation: state interpretation limits. |
+| 001082 | Complete | Application and interpretation: close the application packet. |
+| 001083 | Complete | Prior art and theorem architecture: audit incidence-algebra restriction maps. |
+| 001084 | Complete | Prior art and theorem architecture: audit equalizers and finite sheaf gluing. |
+| 001085 | Complete | Prior art and theorem architecture: audit consensus projection literature. |
+| 001086 | Complete | Prior art and theorem architecture: audit cover refinement naturality. |
+| 001087 | Complete | Prior art and theorem architecture: audit sparse overlap algorithms. |
+| 001088 | Complete | Prior art and theorem architecture: separate rediscovery from residual contribution. |
+| 001089 | Complete | Prior art and theorem architecture: decide theorem status for C-051-C-054. |
+| 001090 | Complete | Prior art and theorem architecture: freeze the Sprint-001100 claim ledger. |
+| 001091 | Complete | Sprint-001100 evidence gate: assemble surviving claims. |
+| 001092 | Complete | Sprint-001100 evidence gate: complete typed proofs. |
+| 001093 | Complete | Sprint-001100 evidence gate: rerun executable checks. |
+| 001094 | Complete | Sprint-001100 evidence gate: audit hypothesis necessity. |
+| 001095 | Complete | Sprint-001100 evidence gate: audit source coverage. |
+| 001096 | Complete | Sprint-001100 evidence gate: audit novelty language. |
+| 001097 | Complete | Sprint-001100 evidence gate: audit external-validity limits. |
+| 001098 | Complete | Sprint-001100 evidence gate: integrate every canonical surface. |
+| 001099 | Complete | Sprint-001100 evidence gate: build and visually inspect the monograph. |
+| 001100 | Complete | Sprint-001100 evidence gate: close Sprint-001100 locally without title promotion. |

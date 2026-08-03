@@ -134,3 +134,9 @@ Detailed objectives are recorded in `SPRINTS-101-200-PLAN.md`.
 - Apply the sole-authority unified-book voice pass at Sprint-402.
 - Keep novelty, sharp constants, general commuting-system classification, and
   external application validity open until direct evidence closes them.
+# After Sprint-001100
+
+1. Obtain independent Gemini and Claude audits at Sprint-001101.
+2. Resolve whether any residual statement exceeds standard equalizer, projection, restriction, or counting facts.
+3. Apply the sole-authority voice refinement and publish at Sprint-001102.
+4. Keep empirical and causal extensions outside the theorem ledger until independently designed evidence exists.
