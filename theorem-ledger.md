@@ -335,3 +335,11 @@ C-059 through C-062 survive as typed standard results. Overbroad variants withou
 ## Sprint-001302 publication gate
 
 Separate Gemini and Claude reports were archived. Warranted corrections were accepted; the erroneous characteristic-two objection was documented and rejected.
+
+## Sprint-001400 cycle
+
+C-063 through C-066 survive as typed standard results. Nonpositive conductances, global consensus on disconnected graphs, cross-fiber mixing, and tree path formulas on cyclic graphs are rejected variants. External review is deferred to Sprint-001401.
+
+## Sprint-001402 publication gate
+
+Independent reports were archived and all warranted precision revisions applied.

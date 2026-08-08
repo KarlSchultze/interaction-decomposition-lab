@@ -700,3 +700,110 @@ Gemini and Claude reports were archived separately. The accepted disposition rep
 ## Sprint-001302 publication gate
 
 Separate Gemini and Claude reports were archived. Warranted corrections were accepted; the erroneous characteristic-two objection was documented and rejected.
+
+## Per-sprint completion ledger, 001303-001400
+
+| Sprint | Status | Increment |
+|---:|---|---|
+| 001303 | Complete | Boundary and source frontier: freeze Sprint-001302 boundaries. |
+| 001304 | Complete | Boundary and source frontier: map weighted Laplacian sources. |
+| 001305 | Complete | Boundary and source frontier: map resolvent projection sources. |
+| 001306 | Complete | Boundary and source frontier: map block penalty sources. |
+| 001307 | Complete | Boundary and source frontier: map tree resistance sources. |
+| 001308 | Complete | Boundary and source frontier: separate standard facts from synthesis. |
+| 001309 | Complete | Boundary and source frontier: type C-063-C-066 dependencies. |
+| 001310 | Complete | Boundary and source frontier: design exact fixtures. |
+| 001311 | Complete | Boundary and source frontier: design failure fixtures. |
+| 001312 | Complete | Boundary and source frontier: freeze candidates. |
+| 001313 | Complete | Candidate C-063 - certificate Laplacian energy: orient certificate edges. |
+| 001314 | Complete | Candidate C-063 - certificate Laplacian energy: assign positive conductances. |
+| 001315 | Complete | Candidate C-063 - certificate Laplacian energy: define weighted incidence. |
+| 001316 | Complete | Candidate C-063 - certificate Laplacian energy: derive the quadratic energy. |
+| 001317 | Complete | Candidate C-063 - certificate Laplacian energy: identify the kernel. |
+| 001318 | Complete | Candidate C-063 - certificate Laplacian energy: prove PSD symmetry. |
+| 001319 | Complete | Candidate C-063 - certificate Laplacian energy: treat isolated vertices. |
+| 001320 | Complete | Candidate C-063 - certificate Laplacian energy: test orientation independence. |
+| 001321 | Complete | Candidate C-063 - certificate Laplacian energy: write exercises and solutions. |
+| 001322 | Complete | Candidate C-063 - certificate Laplacian energy: submit C-063. |
+| 001323 | Complete | Candidate C-064 - resolvent hard-constraint limit: define the Laplacian resolvent. |
+| 001324 | Complete | Candidate C-064 - resolvent hard-constraint limit: diagonalize the PSD operator. |
+| 001325 | Complete | Candidate C-064 - resolvent hard-constraint limit: identify the kernel projector. |
+| 001326 | Complete | Candidate C-064 - resolvent hard-constraint limit: prove strong finite-dimensional convergence. |
+| 001327 | Complete | Candidate C-064 - resolvent hard-constraint limit: derive exact spectral error. |
+| 001328 | Complete | Candidate C-064 - resolvent hard-constraint limit: treat disconnected graphs. |
+| 001329 | Complete | Candidate C-064 - resolvent hard-constraint limit: test small conductance gaps. |
+| 001330 | Complete | Candidate C-064 - resolvent hard-constraint limit: compare penalty scales. |
+| 001331 | Complete | Candidate C-064 - resolvent hard-constraint limit: write exercises and solutions. |
+| 001332 | Complete | Candidate C-064 - resolvent hard-constraint limit: submit C-064. |
+| 001333 | Complete | Candidate C-065 - fiberwise penalty decomposition: form the graph direct sum. |
+| 001334 | Complete | Candidate C-065 - fiberwise penalty decomposition: type fiber block spaces. |
+| 001335 | Complete | Candidate C-065 - fiberwise penalty decomposition: prove block-diagonal Laplacian structure. |
+| 001336 | Complete | Candidate C-065 - fiberwise penalty decomposition: prove resolvent decomposition. |
+| 001337 | Complete | Candidate C-065 - fiberwise penalty decomposition: identify the compatibility projector limit. |
+| 001338 | Complete | Candidate C-065 - fiberwise penalty decomposition: derive the global error maximum. |
+| 001339 | Complete | Candidate C-065 - fiberwise penalty decomposition: treat singleton blocks. |
+| 001340 | Complete | Candidate C-065 - fiberwise penalty decomposition: test heterogeneous fibers. |
+| 001341 | Complete | Candidate C-065 - fiberwise penalty decomposition: write exercises and solutions. |
+| 001342 | Complete | Candidate C-065 - fiberwise penalty decomposition: submit C-065. |
+| 001343 | Complete | Candidate C-066 - tree resistance certificate: define conductance and resistance. |
+| 001344 | Complete | Candidate C-066 - tree resistance certificate: define effective resistance variationally. |
+| 001345 | Complete | Candidate C-066 - tree resistance certificate: solve the unique tree flow. |
+| 001346 | Complete | Candidate C-066 - tree resistance certificate: derive path resistance additivity. |
+| 001347 | Complete | Candidate C-066 - tree resistance certificate: connect bridges to finite paths. |
+| 001348 | Complete | Candidate C-066 - tree resistance certificate: treat singleton paths. |
+| 001349 | Complete | Candidate C-066 - tree resistance certificate: compare cyclic counterexamples. |
+| 001350 | Complete | Candidate C-066 - tree resistance certificate: test weighted trees. |
+| 001351 | Complete | Candidate C-066 - tree resistance certificate: write exercises and solutions. |
+| 001352 | Complete | Candidate C-066 - tree resistance certificate: submit C-066. |
+| 001353 | Complete | Algorithms and certificates: implement weighted Laplacians. |
+| 001354 | Complete | Algorithms and certificates: implement spectral resolvents. |
+| 001355 | Complete | Algorithms and certificates: implement fiber block penalties. |
+| 001356 | Complete | Algorithms and certificates: implement tree resistance. |
+| 001357 | Complete | Algorithms and certificates: emit kernel bases. |
+| 001358 | Complete | Algorithms and certificates: emit convergence rates. |
+| 001359 | Complete | Algorithms and certificates: emit block certificates. |
+| 001360 | Complete | Algorithms and certificates: emit path certificates. |
+| 001361 | Complete | Algorithms and certificates: benchmark heterogeneous graphs. |
+| 001362 | Complete | Algorithms and certificates: close executable evidence. |
+| 001363 | Complete | Necessity and falsification: enumerate graph fixtures. |
+| 001364 | Complete | Necessity and falsification: enumerate conductance fixtures. |
+| 001365 | Complete | Necessity and falsification: search nonpositive-weight failures. |
+| 001366 | Complete | Necessity and falsification: search resolvent-limit failures. |
+| 001367 | Complete | Necessity and falsification: search block-typing failures. |
+| 001368 | Complete | Necessity and falsification: search cyclic path failures. |
+| 001369 | Complete | Necessity and falsification: minimize witnesses. |
+| 001370 | Complete | Necessity and falsification: link hypotheses to witnesses. |
+| 001371 | Complete | Necessity and falsification: withdraw overbroad variants. |
+| 001372 | Complete | Necessity and falsification: close falsification. |
+| 001373 | Complete | Application and interpretation: select a soft-consensus fixture. |
+| 001374 | Complete | Application and interpretation: freeze descriptive contract. |
+| 001375 | Complete | Application and interpretation: build certificate Laplacians. |
+| 001376 | Complete | Application and interpretation: sweep penalty strength. |
+| 001377 | Complete | Application and interpretation: compare hard projection. |
+| 001378 | Complete | Application and interpretation: measure spectral rates. |
+| 001379 | Complete | Application and interpretation: compare tree certificates. |
+| 001380 | Complete | Application and interpretation: measure path vulnerability. |
+| 001381 | Complete | Application and interpretation: state interpretation limits. |
+| 001382 | Complete | Application and interpretation: close application packet. |
+| 001383 | Complete | Prior art and synthesis: audit spectral graph theory. |
+| 001384 | Complete | Prior art and synthesis: audit quadratic penalties. |
+| 001385 | Complete | Prior art and synthesis: audit consensus regularization. |
+| 001386 | Complete | Prior art and synthesis: audit effective resistance. |
+| 001387 | Complete | Prior art and synthesis: audit distributed constraints. |
+| 001388 | Complete | Prior art and synthesis: separate rediscovery from synthesis. |
+| 001389 | Complete | Prior art and synthesis: decide theorem status. |
+| 001390 | Complete | Prior art and synthesis: freeze Sprint-001400 ledger. |
+| 001391 | Complete | Sprint-001400 evidence gate: assemble claims. |
+| 001392 | Complete | Sprint-001400 evidence gate: complete typed proofs. |
+| 001393 | Complete | Sprint-001400 evidence gate: rerun executable checks. |
+| 001394 | Complete | Sprint-001400 evidence gate: audit necessity. |
+| 001395 | Complete | Sprint-001400 evidence gate: audit source coverage. |
+| 001396 | Complete | Sprint-001400 evidence gate: audit novelty language. |
+| 001397 | Complete | Sprint-001400 evidence gate: audit external validity. |
+| 001398 | Complete | Sprint-001400 evidence gate: integrate every surface. |
+| 001399 | Complete | Sprint-001400 evidence gate: build and inspect monograph. |
+| 001400 | Complete | Sprint-001400 evidence gate: close locally without title promotion. |
+
+## Sprint-001402 publication gate
+
+Independent reports were archived and all warranted precision revisions applied.

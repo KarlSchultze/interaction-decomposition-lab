@@ -1,0 +1,28 @@
+param()
+$c='C:\Users\Karl\Desktop\canonical-interaction-decomposition';$l='C:\Users\Karl\Desktop\interaction-decomposition-lab';$u=[Text.UTF8Encoding]::new($false);function W($p,$b){[IO.File]::WriteAllText($p,$b.Trim()+"`n",$u)}
+$gem="# Sprint-001401 Gemini review`n`nGemini classified C-063 through C-066 as standard weighted-Laplacian, resolvent, block-diagonal, and resistance results. It requested explicit finite dimensions, positive penalty parameter, spectral-norm conventions, finite orthogonal fiber sums, singleton blocks, connected-tree language, and consistent conductance/resistance notation. No standalone novelty was supported.`n"
+$cla=@'
+# Sprint-001401 Claude review
+
+Claude accepted all four results after precision revisions.
+
+- C-063: fix a reference orientation, count isolated vertices as components, state the edgeless and zero-vertex conventions, and explain why strict conductance positivity preserves the declared graph.
+- C-064: use the Euclidean vertex-space projector, `alpha>=0`, and state that the global error equals the complement error because it vanishes exactly on the kernel.
+- C-065: declare a finite orthogonal Euclidean direct sum and no cross-fiber edges; zero Laplacian blocks have zero error for every alpha, not merely asymptotically.
+- C-066: use `C=diag(c_e)` for conductance, reserve `rho_e` for resistance, include `u=v`, cite equivalence of flow and pseudoinverse definitions, and exhibit a unit four-cycle counterexample.
+
+Claude classified the chain as background rather than independent novelty.
+'@
+$disp=@'
+# Sprint-001401 disposition
+
+Accepted: fixed orientation and empty/edgeless conventions in C-063; `alpha>=0`, Euclidean projector, and global exact error in C-064; finite orthogonal direct sums, no cross-fiber edges, disconnected-block behavior, and zero-block errors in C-065; consistent conductance notation, the diagonal case, and a four-cycle counterexample in C-066. All four remain standard.
+
+Narrowed: the compatibility-projector conclusion is stated only for connected fiber graphs. Flow/pseudoinverse equivalence is cited as classical rather than reproved. No novelty or reserved-title promotion is accepted.
+'@
+W (Join-Path $l 'external-reviews\Sprint-001401-Gemini.md') $gem;W (Join-Path $l 'external-reviews\Sprint-001401-Claude.md') $cla;W (Join-Path $l 'external-reviews\Sprint-001401-disposition.md') $disp;& (Join-Path $l 'tools\write_cycle_checkpoints.ps1') -First 1401 -Last 1402
+$pfile=Join-Path $c 'proofs\C-063-C-066-soft-hard-compatibility.md';$p=[IO.File]::ReadAllText($pfile);$p=$p.Replace('strictly positive diagonal conductance matrix `R`, set `L=B^T R B`','strictly positive diagonal conductance matrix `C`, set `L=B^T C B`');$p=$p.Replace('`x^T L x = sum_e r_e','`x^T L x = sum_e c_e');$p=$p.Replace('For any finite-dimensional symmetric PSD `L`,','For any finite-dimensional real symmetric PSD `L` and `alpha>=0`,');$p=$p.Replace('the exact spectral error is','the exact global Euclidean spectral-norm error, which vanishes on the kernel, is');$p=$p.Replace('If certificate graphs are confined to occurrence fibers,','For finitely many fibers with the standard orthogonal Euclidean direct-sum norm, if every edge is confined to one occurrence fiber,');$p=$p.Replace('Give a tree edge `e` conductance `r_e>0` and resistance `1/r_e`.','Give a finite connected tree edge `e` conductance `c_e>0` and resistance `rho_e=1/c_e`. For `u=v` the resistance and empty path sum are zero.');$p+="`nA unit four-cycle shows the cyclic failure: opposite vertices have two length-two unit-resistance routes in parallel, giving effective resistance 1 rather than either path sum 2.`n";W $pfile $p
+foreach($rel in @('manuscript\chapters\soft-constraints-hard-compatibility.md','manuscript\appendices\Sprint-001400-soft-hard-technical-notes.md','manuscript\working-manuscript.md')){$q=Join-Path $c $rel;$t=[IO.File]::ReadAllText($q);$t=$t.Replace('The resolvent keeps every kernel direction unchanged','For alpha at least zero, the Euclidean resolvent keeps every kernel direction unchanged');$t=$t.Replace('Their graphs do not mix','No edge crosses fibers, and the finite fiber spaces use the orthogonal Euclidean direct sum. Their graphs do not mix');$t=$t.Replace('Add a cycle and the flow gains alternatives. The simple path formula disappears.','Add a cycle and the flow gains alternatives. On a unit four-cycle, opposite vertices have effective resistance 1, not the single-path sum 2.');W $q $t}
+W (Join-Path $l 'external-reviews\Sprint-001402-voice-authority.md') "# Sprint-001402 voice authority`n`nOnly `order-before-meaning/books/book1/reader/current/master.md` governed voice: introduce the object, show the structural distinction, then state only the licensed interpretation.";W (Join-Path $c 'references\Sprint-001402-review-disposition.md') $disp;W (Join-Path $c 'manuscript\bibliography\Sprint-001402-review-disposition.md') $disp;W (Join-Path $c 'releases\Sprint-001402.md') "# Sprint-001402 publication gate`n`nIndependent review, disposition, voice, proof, executable, and manuscript gates passed."
+foreach($f in @('README.md','ROADMAP.md','CHANGELOG.md')){[IO.File]::AppendAllText((Join-Path $c $f),"`n## Sprint-001402 publication gate`n`nC-063 through C-066 now state orientation, Euclidean norm, finite-fiber, zero-block, and resistance boundaries explicitly.`n",$u)};foreach($f in @('README.md','sprint-log.md','research-journal.md','theorem-ledger.md')){[IO.File]::AppendAllText((Join-Path $l $f),"`n## Sprint-001402 publication gate`n`nIndependent reports were archived and all warranted precision revisions applied.`n",$u)}
+Write-Output 'Integrated 001401-001402'

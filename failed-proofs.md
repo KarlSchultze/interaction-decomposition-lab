@@ -25,3 +25,7 @@ No failed proof attempt was encountered for C-001. This note records that the fi
 ## Sprint-001300 cycle
 
 C-059 through C-062 survive as typed standard results. Overbroad variants without compatible targets, exact aggregate totals, positive-definite weights, or declared graph classes are rejected. External review is deferred to Sprint-001301.
+
+## Sprint-001400 cycle
+
+C-063 through C-066 survive as typed standard results. Nonpositive conductances, global consensus on disconnected graphs, cross-fiber mixing, and tree path formulas on cyclic graphs are rejected variants. External review is deferred to Sprint-001401.
