@@ -486,3 +486,110 @@ gate passes internally while novelty and the final naming gate remain open.
 | 001098 | Complete | Sprint-001100 evidence gate: integrate every canonical surface. |
 | 001099 | Complete | Sprint-001100 evidence gate: build and visually inspect the monograph. |
 | 001100 | Complete | Sprint-001100 evidence gate: close Sprint-001100 locally without title promotion. |
+
+## Per-sprint completion ledger, 001103-001200
+
+| Sprint | Status | Increment |
+|---:|---|---|
+| 001103 | Complete | Boundary and source frontier: freeze Sprint-001102 definitions. |
+| 001104 | Complete | Boundary and source frontier: map finite equalizer sources. |
+| 001105 | Complete | Boundary and source frontier: map weighted projection sources. |
+| 001106 | Complete | Boundary and source frontier: map consensus associativity sources. |
+| 001107 | Complete | Boundary and source frontier: map graph certificate sources. |
+| 001108 | Complete | Boundary and source frontier: separate standard facts from residual questions. |
+| 001109 | Complete | Boundary and source frontier: type the C-055-C-058 dependency graph. |
+| 001110 | Complete | Boundary and source frontier: design positive fixtures. |
+| 001111 | Complete | Boundary and source frontier: design negative fixtures. |
+| 001112 | Complete | Boundary and source frontier: freeze the candidate ledger. |
+| 001113 | Complete | Candidate C-055 - pointwise projection blocks: index occurrence fibers by poset point. |
+| 001114 | Complete | Candidate C-055 - pointwise projection blocks: decompose the observation space by fibers. |
+| 001115 | Complete | Candidate C-055 - pointwise projection blocks: derive each weighted diagonal projection block. |
+| 001116 | Complete | Candidate C-055 - pointwise projection blocks: prove block idempotence. |
+| 001117 | Complete | Candidate C-055 - pointwise projection blocks: prove weighted self-adjointness. |
+| 001118 | Complete | Candidate C-055 - pointwise projection blocks: derive the spectrum. |
+| 001119 | Complete | Candidate C-055 - pointwise projection blocks: derive the operator norm. |
+| 001120 | Complete | Candidate C-055 - pointwise projection blocks: test unequal multiplicities. |
+| 001121 | Complete | Candidate C-055 - pointwise projection blocks: write exercises and solutions. |
+| 001122 | Complete | Candidate C-055 - pointwise projection blocks: submit C-055 to the promotion gate. |
+| 001123 | Complete | Candidate C-056 - associative weighted consensus: define grouped occurrence partitions. |
+| 001124 | Complete | Candidate C-056 - associative weighted consensus: define group totals and means. |
+| 001125 | Complete | Candidate C-056 - associative weighted consensus: prove two-stage averaging identity. |
+| 001126 | Complete | Candidate C-056 - associative weighted consensus: prove arbitrary finite grouping identity. |
+| 001127 | Complete | Candidate C-056 - associative weighted consensus: prove compatibility projection agreement. |
+| 001128 | Complete | Candidate C-056 - associative weighted consensus: analyze refinement transport. |
+| 001129 | Complete | Candidate C-056 - associative weighted consensus: construct failure when totals are discarded. |
+| 001130 | Complete | Candidate C-056 - associative weighted consensus: test unbalanced weights. |
+| 001131 | Complete | Candidate C-056 - associative weighted consensus: write exercises and solutions. |
+| 001132 | Complete | Candidate C-056 - associative weighted consensus: submit C-056 to the promotion gate. |
+| 001133 | Complete | Candidate C-057 - global quadratic error operator: define the chart direct-sum Mobius operator. |
+| 001134 | Complete | Candidate C-057 - global quadratic error operator: type domain and codomain weights. |
+| 001135 | Complete | Candidate C-057 - global quadratic error operator: compose inversion after compatibility projection. |
+| 001136 | Complete | Candidate C-057 - global quadratic error operator: derive the exact error operator. |
+| 001137 | Complete | Candidate C-057 - global quadratic error operator: derive its induced norm bound. |
+| 001138 | Complete | Candidate C-057 - global quadratic error operator: derive the quadratic energy form. |
+| 001139 | Complete | Candidate C-057 - global quadratic error operator: separate sharp norm from computable upper bound. |
+| 001140 | Complete | Candidate C-057 - global quadratic error operator: test adversarial directions. |
+| 001141 | Complete | Candidate C-057 - global quadratic error operator: write exercises and solutions. |
+| 001142 | Complete | Candidate C-057 - global quadratic error operator: submit C-057 to the promotion gate. |
+| 001143 | Complete | Candidate C-058 - minimal graph certificates: define a pairwise equality certificate graph. |
+| 001144 | Complete | Candidate C-058 - minimal graph certificates: prove connectedness is sufficient per fiber. |
+| 001145 | Complete | Candidate C-058 - minimal graph certificates: prove disconnectedness is insufficient. |
+| 001146 | Complete | Candidate C-058 - minimal graph certificates: derive the m-1 edge lower bound. |
+| 001147 | Complete | Candidate C-058 - minimal graph certificates: sum the bound over fibers. |
+| 001148 | Complete | Candidate C-058 - minimal graph certificates: show star and tree certificates attain it. |
+| 001149 | Complete | Candidate C-058 - minimal graph certificates: separate graph certificates from other encodings. |
+| 001150 | Complete | Candidate C-058 - minimal graph certificates: test dense and sparse covers. |
+| 001151 | Complete | Candidate C-058 - minimal graph certificates: write exercises and solutions. |
+| 001152 | Complete | Candidate C-058 - minimal graph certificates: submit C-058 to the promotion gate. |
+| 001153 | Complete | Algorithms and certificates: specify fiber-indexed inputs. |
+| 001154 | Complete | Algorithms and certificates: implement projection blocks. |
+| 001155 | Complete | Algorithms and certificates: implement two-stage consensus. |
+| 001156 | Complete | Algorithms and certificates: implement the global error operator. |
+| 001157 | Complete | Algorithms and certificates: implement spanning-tree certificates. |
+| 001158 | Complete | Algorithms and certificates: emit spectral certificates. |
+| 001159 | Complete | Algorithms and certificates: emit reconstruction certificates. |
+| 001160 | Complete | Algorithms and certificates: benchmark Boolean covers. |
+| 001161 | Complete | Algorithms and certificates: benchmark general finite covers. |
+| 001162 | Complete | Algorithms and certificates: close executable evidence. |
+| 001163 | Complete | Necessity and falsification: enumerate occurrence fibers. |
+| 001164 | Complete | Necessity and falsification: enumerate grouping schemes. |
+| 001165 | Complete | Necessity and falsification: search projection-block failures. |
+| 001166 | Complete | Necessity and falsification: search associativity failures. |
+| 001167 | Complete | Necessity and falsification: search error-bound failures. |
+| 001168 | Complete | Necessity and falsification: search disconnected certificate failures. |
+| 001169 | Complete | Necessity and falsification: minimize witnesses. |
+| 001170 | Complete | Necessity and falsification: link hypotheses to witnesses. |
+| 001171 | Complete | Necessity and falsification: withdraw overbroad variants. |
+| 001172 | Complete | Necessity and falsification: close the falsification ledger. |
+| 001173 | Complete | Application and interpretation: select a hierarchical distributed fixture. |
+| 001174 | Complete | Application and interpretation: freeze its descriptive contract. |
+| 001175 | Complete | Application and interpretation: form occurrence fibers. |
+| 001176 | Complete | Application and interpretation: run direct consensus. |
+| 001177 | Complete | Application and interpretation: run grouped consensus. |
+| 001178 | Complete | Application and interpretation: compare corrected fields. |
+| 001179 | Complete | Application and interpretation: propagate inversion errors. |
+| 001180 | Complete | Application and interpretation: compare certificate graphs. |
+| 001181 | Complete | Application and interpretation: state interpretation limits. |
+| 001182 | Complete | Application and interpretation: close the application packet. |
+| 001183 | Complete | Prior art and architecture: audit block projection literature. |
+| 001184 | Complete | Prior art and architecture: audit federated averaging identities. |
+| 001185 | Complete | Prior art and architecture: audit frame and operator error bounds. |
+| 001186 | Complete | Prior art and architecture: audit equality testing graphs. |
+| 001187 | Complete | Prior art and architecture: audit distributed Mobius algorithms. |
+| 001188 | Complete | Prior art and architecture: separate rediscovery from residual contribution. |
+| 001189 | Complete | Prior art and architecture: decide theorem status. |
+| 001190 | Complete | Prior art and architecture: freeze the Sprint-001200 claim ledger. |
+| 001191 | Complete | Sprint-001200 evidence gate: assemble surviving claims. |
+| 001192 | Complete | Sprint-001200 evidence gate: complete typed proofs. |
+| 001193 | Complete | Sprint-001200 evidence gate: rerun executable checks. |
+| 001194 | Complete | Sprint-001200 evidence gate: audit hypothesis necessity. |
+| 001195 | Complete | Sprint-001200 evidence gate: audit source coverage. |
+| 001196 | Complete | Sprint-001200 evidence gate: audit novelty language. |
+| 001197 | Complete | Sprint-001200 evidence gate: audit external-validity limits. |
+| 001198 | Complete | Sprint-001200 evidence gate: integrate every canonical surface. |
+| 001199 | Complete | Sprint-001200 evidence gate: build and inspect the monograph. |
+| 001200 | Complete | Sprint-001200 evidence gate: close Sprint-001200 locally without title promotion. |
+
+## Sprint-001202 publication gate
+
+Gemini and Claude reports were archived separately. The accepted disposition repairs C-055 through C-058 and preserves their standard-fact classification.

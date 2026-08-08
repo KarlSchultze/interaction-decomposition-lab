@@ -315,3 +315,15 @@ The following is a non-mathematical schema fixture, not a ledger entry:
 - C-054: exact `N-|P|` representative-comparison certificate count and declared-input local recurrence work, proved within the stated scheme.
 
 None is promoted as historically novel. The next decision gate is Sprint-001101/001102.
+# Sprint-001200 additions
+
+- C-055: compatibility projection decomposes into weighted point-fiber blocks with idempotence, weighted self-adjointness, rank, spectrum, and norm stated explicitly.
+- C-056: hierarchical weighted consensus equals direct consensus when every aggregate carries both its mean and total weight.
+- C-057: corrected primitive error is the typed operator `A=M Pi`, with induced norm and exact Euclidean quadratic form.
+- C-058: connected pairwise equality certificates require and attain `N-|P|` edges across occurrence fibers.
+
+All remain classified as standard finite consequences pending Sprint-001201 review.
+
+## Sprint-001202 publication gate
+
+Gemini and Claude reports were archived separately. The accepted disposition repairs C-055 through C-058 and preserves their standard-fact classification.

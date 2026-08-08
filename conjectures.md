@@ -6,3 +6,6 @@ C-001 is the sole admitted candidate statement and has passed the repository's a
 # Sprint-001100 conjecture status
 
 C-051 through C-054 are no longer conjectures in their narrowed finite forms. No stronger connectivity-free, singular-weight, incomplete-refinement, or universal complexity variant survives. Historical novelty remains unresolved and unclaimed.
+# Sprint-001200 conjecture status
+
+C-055 through C-058 are proved in their narrowed finite forms. Stronger strict-contraction, weight-free hierarchy, exact product-norm, and model-free lower-bound variants are withdrawn.

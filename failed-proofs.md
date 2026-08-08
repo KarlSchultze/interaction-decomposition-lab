@@ -15,3 +15,9 @@ No failed proof attempt was encountered for C-001. This note records that the fi
 - C-052 with zero or negative weights: rejected because the stated weighted inner product and unique projection are lost.
 - C-053 for a refinement that does not cover the same poset: rejected because global gluing cannot be recovered.
 - C-054 as a universal lower bound: rejected because `N-|P|` is exact only for the declared representative-comparison certificate, not every possible encoding or randomized algorithm.
+# Sprint-001200 rejected variants
+
+- Strict uniform contraction for compatibility projection: rejected; orthogonal projection is nonexpansive and has norm one.
+- Hierarchical averaging without aggregate weights: rejected by unequal-group counterexamples.
+- Treating `||M||||Pi||` as the exact norm of `M Pi`: rejected; it is only a sufficient upper bound.
+- Extending the `N-|P|` lower bound beyond pairwise equality graph certificates: rejected as outside the proved model.
