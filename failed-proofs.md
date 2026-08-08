@@ -21,3 +21,7 @@ No failed proof attempt was encountered for C-001. This note records that the fi
 - Hierarchical averaging without aggregate weights: rejected by unequal-group counterexamples.
 - Treating `||M||||Pi||` as the exact norm of `M Pi`: rejected; it is only a sufficient upper bound.
 - Extending the `N-|P|` lower bound beyond pairwise equality graph certificates: rejected as outside the proved model.
+
+## Sprint-001300 cycle
+
+C-059 through C-062 survive as typed standard results. Overbroad variants without compatible targets, exact aggregate totals, positive-definite weights, or declared graph classes are rejected. External review is deferred to Sprint-001301.

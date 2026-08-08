@@ -593,3 +593,110 @@ gate passes internally while novelty and the final naming gate remain open.
 ## Sprint-001202 publication gate
 
 Gemini and Claude reports were archived separately. The accepted disposition repairs C-055 through C-058 and preserves their standard-fact classification.
+
+## Per-sprint completion ledger, 001203-001300
+
+| Sprint | Status | Increment |
+|---:|---|---|
+| 001203 | Complete | Boundary and source frontier: freeze the Sprint-001202 typed architecture. |
+| 001204 | Complete | Boundary and source frontier: map weighted Pythagorean sources. |
+| 001205 | Complete | Boundary and source frontier: map hierarchical variance sources. |
+| 001206 | Complete | Boundary and source frontier: map sharp amplification sources. |
+| 001207 | Complete | Boundary and source frontier: map incidence-rank sources. |
+| 001208 | Complete | Boundary and source frontier: separate standard facts from synthesis questions. |
+| 001209 | Complete | Boundary and source frontier: type the C-059-C-062 dependency graph. |
+| 001210 | Complete | Boundary and source frontier: design exact fixtures. |
+| 001211 | Complete | Boundary and source frontier: design adversarial fixtures. |
+| 001212 | Complete | Boundary and source frontier: freeze the candidate ledger. |
+| 001213 | Complete | Candidate C-059 - compatible residual Pythagoras: define compatible targets. |
+| 001214 | Complete | Candidate C-059 - compatible residual Pythagoras: split observation error by projection. |
+| 001215 | Complete | Candidate C-059 - compatible residual Pythagoras: prove weighted orthogonality. |
+| 001216 | Complete | Candidate C-059 - compatible residual Pythagoras: derive the Pythagorean identity. |
+| 001217 | Complete | Candidate C-059 - compatible residual Pythagoras: derive best-approximation uniqueness. |
+| 001218 | Complete | Candidate C-059 - compatible residual Pythagoras: treat singleton fibers. |
+| 001219 | Complete | Candidate C-059 - compatible residual Pythagoras: test unequal weights. |
+| 001220 | Complete | Candidate C-059 - compatible residual Pythagoras: separate identity from interpretation. |
+| 001221 | Complete | Candidate C-059 - compatible residual Pythagoras: write exercises and solutions. |
+| 001222 | Complete | Candidate C-059 - compatible residual Pythagoras: submit C-059 to the promotion gate. |
+| 001223 | Complete | Candidate C-060 - hierarchical variance decomposition: define leaf and group totals. |
+| 001224 | Complete | Candidate C-060 - hierarchical variance decomposition: define within-group residual energy. |
+| 001225 | Complete | Candidate C-060 - hierarchical variance decomposition: define between-group energy. |
+| 001226 | Complete | Candidate C-060 - hierarchical variance decomposition: prove the two-level identity. |
+| 001227 | Complete | Candidate C-060 - hierarchical variance decomposition: extend by induction over grouping trees. |
+| 001228 | Complete | Candidate C-060 - hierarchical variance decomposition: treat one-child nodes. |
+| 001229 | Complete | Candidate C-060 - hierarchical variance decomposition: construct failure without exact totals. |
+| 001230 | Complete | Candidate C-060 - hierarchical variance decomposition: test unbalanced trees. |
+| 001231 | Complete | Candidate C-060 - hierarchical variance decomposition: write exercises and solutions. |
+| 001232 | Complete | Candidate C-060 - hierarchical variance decomposition: submit C-060 to the promotion gate. |
+| 001233 | Complete | Candidate C-061 - sharp weighted amplification: freeze weighted Hilbert coordinates. |
+| 001234 | Complete | Candidate C-061 - sharp weighted amplification: define the conjugated matrix. |
+| 001235 | Complete | Candidate C-061 - sharp weighted amplification: derive the weighted Rayleigh quotient. |
+| 001236 | Complete | Candidate C-061 - sharp weighted amplification: prove the largest-eigenvalue formula. |
+| 001237 | Complete | Candidate C-061 - sharp weighted amplification: identify maximizing directions. |
+| 001238 | Complete | Candidate C-061 - sharp weighted amplification: compare product bounds. |
+| 001239 | Complete | Candidate C-061 - sharp weighted amplification: treat rank-deficient operators. |
+| 001240 | Complete | Candidate C-061 - sharp weighted amplification: test ill-conditioned weights. |
+| 001241 | Complete | Candidate C-061 - sharp weighted amplification: write exercises and solutions. |
+| 001242 | Complete | Candidate C-061 - sharp weighted amplification: submit C-061 to the promotion gate. |
+| 001243 | Complete | Candidate C-062 - incidence rank and certificate kernel: orient within-fiber certificate graphs. |
+| 001244 | Complete | Candidate C-062 - incidence rank and certificate kernel: define the incidence operator. |
+| 001245 | Complete | Candidate C-062 - incidence rank and certificate kernel: identify its kernel. |
+| 001246 | Complete | Candidate C-062 - incidence rank and certificate kernel: prove rank equals vertices minus components. |
+| 001247 | Complete | Candidate C-062 - incidence rank and certificate kernel: recover the connected certificate criterion. |
+| 001248 | Complete | Candidate C-062 - incidence rank and certificate kernel: derive forest deletion behavior. |
+| 001249 | Complete | Candidate C-062 - incidence rank and certificate kernel: treat singleton and empty-edge cases. |
+| 001250 | Complete | Candidate C-062 - incidence rank and certificate kernel: test multicomponent fixtures. |
+| 001251 | Complete | Candidate C-062 - incidence rank and certificate kernel: write exercises and solutions. |
+| 001252 | Complete | Candidate C-062 - incidence rank and certificate kernel: submit C-062 to the promotion gate. |
+| 001253 | Complete | Algorithms and exact certificates: implement residual splitting. |
+| 001254 | Complete | Algorithms and exact certificates: implement tree variance aggregation. |
+| 001255 | Complete | Algorithms and exact certificates: implement weighted conjugation. |
+| 001256 | Complete | Algorithms and exact certificates: implement incidence ranks. |
+| 001257 | Complete | Algorithms and exact certificates: emit orthogonality certificates. |
+| 001258 | Complete | Algorithms and exact certificates: emit energy certificates. |
+| 001259 | Complete | Algorithms and exact certificates: emit maximizing directions. |
+| 001260 | Complete | Algorithms and exact certificates: emit component certificates. |
+| 001261 | Complete | Algorithms and exact certificates: benchmark heterogeneous fibers. |
+| 001262 | Complete | Algorithms and exact certificates: close executable evidence. |
+| 001263 | Complete | Necessity and falsification: enumerate compatible targets. |
+| 001264 | Complete | Necessity and falsification: enumerate grouping trees. |
+| 001265 | Complete | Necessity and falsification: search Pythagorean failures outside compatibility. |
+| 001266 | Complete | Necessity and falsification: search variance failures without totals. |
+| 001267 | Complete | Necessity and falsification: search spectral typing failures. |
+| 001268 | Complete | Necessity and falsification: search incidence-rank failures. |
+| 001269 | Complete | Necessity and falsification: minimize witnesses. |
+| 001270 | Complete | Necessity and falsification: link each hypothesis to a witness. |
+| 001271 | Complete | Necessity and falsification: withdraw overbroad variants. |
+| 001272 | Complete | Necessity and falsification: close the falsification ledger. |
+| 001273 | Complete | Application and interpretation: select a distributed consensus fixture. |
+| 001274 | Complete | Application and interpretation: freeze its descriptive contract. |
+| 001275 | Complete | Application and interpretation: measure within-fiber disagreement. |
+| 001276 | Complete | Application and interpretation: measure between-group displacement. |
+| 001277 | Complete | Application and interpretation: compute sharp amplification. |
+| 001278 | Complete | Application and interpretation: build sparse certificates. |
+| 001279 | Complete | Application and interpretation: delete certificate edges. |
+| 001280 | Complete | Application and interpretation: compare component kernels. |
+| 001281 | Complete | Application and interpretation: state interpretation limits. |
+| 001282 | Complete | Application and interpretation: close the application packet. |
+| 001283 | Complete | Prior art and synthesis: audit weighted ANOVA identities. |
+| 001284 | Complete | Prior art and synthesis: audit parallel variance algorithms. |
+| 001285 | Complete | Prior art and synthesis: audit generalized singular values. |
+| 001286 | Complete | Prior art and synthesis: audit incidence-rank theorems. |
+| 001287 | Complete | Prior art and synthesis: audit consensus certificate literature. |
+| 001288 | Complete | Prior art and synthesis: separate rediscovery from synthesis. |
+| 001289 | Complete | Prior art and synthesis: decide theorem status. |
+| 001290 | Complete | Prior art and synthesis: freeze the Sprint-001300 claim ledger. |
+| 001291 | Complete | Sprint-001300 evidence gate: assemble surviving claims. |
+| 001292 | Complete | Sprint-001300 evidence gate: complete typed proofs. |
+| 001293 | Complete | Sprint-001300 evidence gate: rerun executable checks. |
+| 001294 | Complete | Sprint-001300 evidence gate: audit hypothesis necessity. |
+| 001295 | Complete | Sprint-001300 evidence gate: audit source coverage. |
+| 001296 | Complete | Sprint-001300 evidence gate: audit novelty language. |
+| 001297 | Complete | Sprint-001300 evidence gate: audit external-validity limits. |
+| 001298 | Complete | Sprint-001300 evidence gate: integrate every canonical surface. |
+| 001299 | Complete | Sprint-001300 evidence gate: build and inspect the monograph. |
+| 001300 | Complete | Sprint-001300 evidence gate: close Sprint-001300 locally without title promotion. |
+
+## Sprint-001302 publication gate
+
+Separate Gemini and Claude reports were archived. Warranted corrections were accepted; the erroneous characteristic-two objection was documented and rejected.

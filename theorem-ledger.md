@@ -327,3 +327,11 @@ All remain classified as standard finite consequences pending Sprint-001201 revi
 ## Sprint-001202 publication gate
 
 Gemini and Claude reports were archived separately. The accepted disposition repairs C-055 through C-058 and preserves their standard-fact classification.
+
+## Sprint-001300 cycle
+
+C-059 through C-062 survive as typed standard results. Overbroad variants without compatible targets, exact aggregate totals, positive-definite weights, or declared graph classes are rejected. External review is deferred to Sprint-001301.
+
+## Sprint-001302 publication gate
+
+Separate Gemini and Claude reports were archived. Warranted corrections were accepted; the erroneous characteristic-two objection was documented and rejected.
