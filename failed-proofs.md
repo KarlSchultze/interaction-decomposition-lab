@@ -29,3 +29,7 @@ C-059 through C-062 survive as typed standard results. Overbroad variants withou
 ## Sprint-001400 cycle
 
 C-063 through C-066 survive as typed standard results. Nonpositive conductances, global consensus on disconnected graphs, cross-fiber mixing, and tree path formulas on cyclic graphs are rejected variants. External review is deferred to Sprint-001401.
+
+## Sprint-001500 cycle
+
+C-067-C-070 survive locally. Nonpositive edge updates, unspecified norms, and commuting singular-limit variants are rejected.

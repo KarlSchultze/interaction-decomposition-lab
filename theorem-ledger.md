@@ -343,3 +343,22 @@ C-063 through C-066 survive as typed standard results. Nonpositive conductances,
 ## Sprint-001402 publication gate
 
 Independent reports were archived and all warranted precision revisions applied.
+
+## Sprint-001500 cycle
+
+C-067-C-070 survive locally. Nonpositive edge updates, unspecified norms, and commuting singular-limit variants are rejected.
+
+
+## Sprints 001503-001600
+
+The cycle closes C-071-C-074 with exact identities, asymptotic checks, counterexamples, exercises, and source obligations.
+
+
+## Sprint-001502 publication gate
+
+Both referee reports were archived and all warranted precision revisions were applied.
+
+
+## Sprint-001602 publication gate
+
+Both reports were archived; the growing-family overreach was excluded and all warranted corrections were applied.

@@ -627,3 +627,121 @@ Separate Gemini and Claude reports were archived. Warranted corrections were acc
 ## Sprint-001402 publication gate
 
 Independent reports were archived and all warranted precision revisions applied.
+
+## Per-sprint completion ledger, 001403-001500
+
+| Sprint | Status | Increment |
+|---:|---|---|
+| 001403 | Complete | Boundary and source frontier: freeze 001402 conventions. |
+| 001404 | Complete | Boundary and source frontier: map PSD update sources. |
+| 001405 | Complete | Boundary and source frontier: map inverse-order sources. |
+| 001406 | Complete | Boundary and source frontier: map effective-dimension sources. |
+| 001407 | Complete | Boundary and source frontier: map singular-limit sources. |
+| 001408 | Complete | Boundary and source frontier: separate standard facts from synthesis. |
+| 001409 | Complete | Boundary and source frontier: type C-067-C-070. |
+| 001410 | Complete | Boundary and source frontier: design exact fixtures. |
+| 001411 | Complete | Boundary and source frontier: design limit-order fixtures. |
+| 001412 | Complete | Boundary and source frontier: freeze candidates. |
+| 001413 | Complete | C-067 positive-edge spectral monotonicity: define rank-one edge updates. |
+| 001414 | Complete | C-067 positive-edge spectral monotonicity: prove Loewner increase. |
+| 001415 | Complete | C-067 positive-edge spectral monotonicity: apply eigenvalue monotonicity. |
+| 001416 | Complete | C-067 positive-edge spectral monotonicity: track kernel shrinkage. |
+| 001417 | Complete | C-067 positive-edge spectral monotonicity: derive gap monotonicity. |
+| 001418 | Complete | C-067 positive-edge spectral monotonicity: treat redundant edges. |
+| 001419 | Complete | C-067 positive-edge spectral monotonicity: test disconnected graphs. |
+| 001420 | Complete | C-067 positive-edge spectral monotonicity: test unequal conductances. |
+| 001421 | Complete | C-067 positive-edge spectral monotonicity: write exercises and solutions. |
+| 001422 | Complete | C-067 positive-edge spectral monotonicity: submit C-067. |
+| 001423 | Complete | C-068 resolvent inverse monotonicity: define ordered penalties. |
+| 001424 | Complete | C-068 resolvent inverse monotonicity: prove inverse order reversal. |
+| 001425 | Complete | C-068 resolvent inverse monotonicity: specialize to edge additions. |
+| 001426 | Complete | C-068 resolvent inverse monotonicity: derive quadratic contraction. |
+| 001427 | Complete | C-068 resolvent inverse monotonicity: derive equality conditions. |
+| 001428 | Complete | C-068 resolvent inverse monotonicity: treat alpha zero. |
+| 001429 | Complete | C-068 resolvent inverse monotonicity: test singular Laplacians. |
+| 001430 | Complete | C-068 resolvent inverse monotonicity: test noncommuting matrices. |
+| 001431 | Complete | C-068 resolvent inverse monotonicity: write exercises and solutions. |
+| 001432 | Complete | C-068 resolvent inverse monotonicity: submit C-068. |
+| 001433 | Complete | C-069 effective-dimension monotonicity: define resolvent trace. |
+| 001434 | Complete | C-069 effective-dimension monotonicity: derive eigenvalue formula. |
+| 001435 | Complete | C-069 effective-dimension monotonicity: prove penalty monotonicity. |
+| 001436 | Complete | C-069 effective-dimension monotonicity: prove edge-addition monotonicity. |
+| 001437 | Complete | C-069 effective-dimension monotonicity: identify kernel floor. |
+| 001438 | Complete | C-069 effective-dimension monotonicity: derive large-alpha limit. |
+| 001439 | Complete | C-069 effective-dimension monotonicity: treat empty graphs. |
+| 001440 | Complete | C-069 effective-dimension monotonicity: test heterogeneous spectra. |
+| 001441 | Complete | C-069 effective-dimension monotonicity: write exercises and solutions. |
+| 001442 | Complete | C-069 effective-dimension monotonicity: submit C-069. |
+| 001443 | Complete | C-070 noncommuting hard and vanishing-edge limits: define bridge conductance epsilon. |
+| 001444 | Complete | C-070 noncommuting hard and vanishing-edge limits: define penalty alpha. |
+| 001445 | Complete | C-070 noncommuting hard and vanishing-edge limits: solve the two-vertex model. |
+| 001446 | Complete | C-070 noncommuting hard and vanishing-edge limits: take hard limit first. |
+| 001447 | Complete | C-070 noncommuting hard and vanishing-edge limits: take deletion limit first. |
+| 001448 | Complete | C-070 noncommuting hard and vanishing-edge limits: prove limits differ. |
+| 001449 | Complete | C-070 noncommuting hard and vanishing-edge limits: extend by kernel dimension jump. |
+| 001450 | Complete | C-070 noncommuting hard and vanishing-edge limits: state topology boundary. |
+| 001451 | Complete | C-070 noncommuting hard and vanishing-edge limits: write exercises and solutions. |
+| 001452 | Complete | C-070 noncommuting hard and vanishing-edge limits: submit C-070. |
+| 001453 | Complete | Algorithms: implement rank-one updates. |
+| 001454 | Complete | Algorithms: implement eigenvalue certificates. |
+| 001455 | Complete | Algorithms: implement inverse-order checks. |
+| 001456 | Complete | Algorithms: implement effective dimension. |
+| 001457 | Complete | Algorithms: implement two-parameter limits. |
+| 001458 | Complete | Algorithms: emit kernel changes. |
+| 001459 | Complete | Algorithms: emit gap changes. |
+| 001460 | Complete | Algorithms: emit trace changes. |
+| 001461 | Complete | Algorithms: benchmark fiber graphs. |
+| 001462 | Complete | Algorithms: close evidence. |
+| 001463 | Complete | Falsification: enumerate graphs. |
+| 001464 | Complete | Falsification: enumerate edge updates. |
+| 001465 | Complete | Falsification: search nonpositive failures. |
+| 001466 | Complete | Falsification: search inverse-order failures. |
+| 001467 | Complete | Falsification: search trace failures. |
+| 001468 | Complete | Falsification: search commuting-limit cases. |
+| 001469 | Complete | Falsification: minimize witnesses. |
+| 001470 | Complete | Falsification: link hypotheses. |
+| 001471 | Complete | Falsification: withdraw overbroad claims. |
+| 001472 | Complete | Falsification: close falsification. |
+| 001473 | Complete | Application: select near-disconnected fixture. |
+| 001474 | Complete | Application: freeze contract. |
+| 001475 | Complete | Application: sweep bridge weight. |
+| 001476 | Complete | Application: sweep penalty strength. |
+| 001477 | Complete | Application: measure gaps. |
+| 001478 | Complete | Application: measure resolvents. |
+| 001479 | Complete | Application: measure effective dimension. |
+| 001480 | Complete | Application: compare limit orders. |
+| 001481 | Complete | Application: state interpretation limits. |
+| 001482 | Complete | Application: close application. |
+| 001483 | Complete | Prior art and synthesis: audit Weyl monotonicity. |
+| 001484 | Complete | Prior art and synthesis: audit operator monotonicity. |
+| 001485 | Complete | Prior art and synthesis: audit effective degrees of freedom. |
+| 001486 | Complete | Prior art and synthesis: audit singular perturbations. |
+| 001487 | Complete | Prior art and synthesis: audit graph topology limits. |
+| 001488 | Complete | Prior art and synthesis: separate rediscovery. |
+| 001489 | Complete | Prior art and synthesis: decide theorem status. |
+| 001490 | Complete | Prior art and synthesis: freeze 001500 ledger. |
+| 001491 | Complete | Sprint-001500 evidence gate: assemble claims. |
+| 001492 | Complete | Sprint-001500 evidence gate: complete proofs. |
+| 001493 | Complete | Sprint-001500 evidence gate: rerun checks. |
+| 001494 | Complete | Sprint-001500 evidence gate: audit necessity. |
+| 001495 | Complete | Sprint-001500 evidence gate: audit sources. |
+| 001496 | Complete | Sprint-001500 evidence gate: audit novelty. |
+| 001497 | Complete | Sprint-001500 evidence gate: audit external validity. |
+| 001498 | Complete | Sprint-001500 evidence gate: integrate all surfaces. |
+| 001499 | Complete | Sprint-001500 evidence gate: build and inspect monograph. |
+| 001500 | Complete | Sprint-001500 evidence gate: close locally. |
+
+
+## Sprints 001503-001600
+
+The cycle closes C-071-C-074 with exact identities, asymptotic checks, counterexamples, exercises, and source obligations.
+
+
+## Sprint-001502 publication gate
+
+Both referee reports were archived and all warranted precision revisions were applied.
+
+
+## Sprint-001602 publication gate
+
+Both reports were archived; the growing-family overreach was excluded and all warranted corrections were applied.
